@@ -151,6 +151,8 @@ function renderMarket(){
 function renderSection(s){
   let body="", count="";
   if(s.market){ count = MARKET ? `${esc(MARKET.updated||"")} 時点` : ""; body=`<div id="mkt">${renderMarket()}</div>`; }
+  else if((s.flowers && !s.flowers.length) || (s.books && !s.books.length)){ count="0件";
+    body=`<div class="none">${esc(s.emptyText||"該当なし")}</div>`; }
   else if(s.flowers){ count=s.flowers.length+"件";
     body=s.flowers.map(f=>{ const img=f.image&&safeUrl(f.image.url);
       return `<div class="card flower"><div><div class="img" data-art='${esc(JSON.stringify(f.art||{}))}'>${img?`<img src="${esc(img)}" alt="${esc(f.title)}" loading="lazy" onerror="imgFallback(this)">`:flowerSVG(f.art)}</div>
