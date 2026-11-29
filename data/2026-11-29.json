@@ -1,42 +1,182 @@
 {
   "date": "2026-11-29",
-  "generated": "2026-11-29 06:00",
+  "generated": "2026-11-29 11:20",
   "sections": [
-    { "id": "vuln", "title": "重大な製品脆弱性", "emptyText": "新たな重大脆弱性の報告はありません", "items": [
-      { "title": "Drupal コアに「極めて重大」な乗っ取り脆弱性、悪用確認で CISA が KEV に追加", "sev": "crit", "label": "悪用確認",
-        "body": "CVE-2026-136716。インストールが不完全など特殊な状態のサイトで乗っ取りが可能になる。修正版は 11.4.14 / 11.3.23 / 10.6.23 で、サポート終了版には修正がない。連邦機関の対応期限は11月30日。", "src": "The Hacker News", "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html" },
-      { "title": "CISA が10件を KEV に追加、Mitel MiCollab(CVSS 10.0)や Xen Orchestra(9.8)など", "sev": "crit", "label": "CVSS 10.0",
-        "body": "Mitel MiCollab の複数脆弱性に加え、Vates Xen Orchestra(9.8)、HPE Juniper Session Smart(9.8)、Danfoss AK-SM 800A(9.9)などで悪用が確認された。該当製品は至急パッチ適用を。", "src": "The Hacker News", "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html" },
-      { "title": "VMware vCenter に認証回避の脆弱性、ゼロデイとして悪用されていた", "sev": "crit", "label": "CVSS 9.8",
-        "body": "CVE-2026-123890。vCenter 8.0/9.0/9.1 のディレクトリサービスに存在し、Google は中国関連とみられる攻撃者が9月に悪用したと報告。回避策はなくパッチ適用が必要。", "src": "The Hacker News", "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html" }
-    ] },
-    { "id": "incident", "title": "重大セキュリティインシデント", "emptyText": "大きなインシデントの報道はありません", "items": [
-      { "title": "1Password、従業員の GitHub アカウント侵害でソースコードと一部顧客の管理データが流出", "sev": "high", "label": "影響大",
-        "body": "11月19日ごろに侵害され、非公開リポジトリのコピーや、一部顧客の氏名・メールアドレス等が取得された。保管庫の中身は無事で、同社はトークン失効や認証情報の更新を実施。", "src": "The Hacker News", "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html" },
-      { "title": "米財務省 FinCEN で不正アクセス、一部システムを停止し提出期限を延長", "sev": "high", "label": "影響大",
-        "body": "一部システムへの不正アクセスを受け予防的に停止した。データ閲覧の有無や攻撃者は未公表で、一部の提出期限は12月30日に延長された。", "src": "The Hacker News", "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html" }
-    ] },
-    { "id": "world", "title": "世界のホットニュース", "items": [
-      { "title": "アルバニアで首相退陣を求める大規模デモ、警察と衝突", "sev": "info", "label": "国際",
-        "body": "独立記念日にティラナで数千人が汚職疑惑や生活苦を訴え、ラマ首相の辞任を要求。政府は汚職疑惑を否定している。", "src": "Open Chronicle(Reuters 報道の要約)", "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/" },
-      { "title": "英労働年金省にサイバー攻撃、一部の給付・年金サービスが停止", "sev": "info", "label": "国際",
-        "body": "同省はインシデントを認めたが、給付や年金の支払いは通常どおり続くと説明。攻撃者は不明。", "src": "Open Chronicle(Reuters 報道の要約)", "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/" },
-      { "title": "豪ビクトリア州議会選、保守連合が圧勝し12年続いた労働党政権が終了へ", "sev": "info", "label": "国際",
-        "body": "ジェス・ウィルソン氏が州首相に就任する見通しで、現職首相は敗北を認めた。開票は続いている。", "src": "Open Chronicle(ABC News 報道の要約)", "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/" }
-    ] },
-    { "id": "flower", "title": "いま見頃の花", "flowers": [] },
-    { "id": "event", "title": "都内イベント", "emptyText": "直近の該当イベントは見つかりませんでした", "items": [] },
-    { "id": "book", "title": "おすすめビジネス書", "books": [] },
-    { "id": "market", "title": "マーケット", "market": true },
-    { "id": "ai", "title": "AI関連", "items": [
-      { "title": "Anthropic、コード変更を AI が確認・修正・承認する「Claude Ship」を発表", "sev": "info", "label": "モデル",
-        "body": "コードレビューは一般提供、PR Steward と Claude Approvals は Team/Enterprise 向けベータ。チームが定めた方針の範囲で定型的な変更を自動承認できる。", "src": "TechCrunch", "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/" },
-      { "title": "Nvidia、東南アジア4か国向けサーバー出荷を一時停止", "sev": "info", "label": "規制",
-        "body": "米輸出規制の順守確認のため、パートナーにマレーシア・シンガポール・タイ・インドネシア向け出荷停止を要請したと報じられた。中国企業による遠隔利用の抜け穴への取り締まりが背景。", "src": "TechCrunch", "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/" },
-      { "title": "42州の司法長官、Character.AI のユーザーチャット売却に待ったを要請", "sev": "info", "label": "規制",
-        "body": "破産手続き中の同社が2,100万超のアカウントに紐づく会話データを競売にかけることに対し、プライバシー方針に反するとして裁判所に差し止めを求めた。", "src": "TechCrunch", "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/" },
-      { "title": "OpenAI、Apple の訴えに反訴 仕入先への圧力などを主張", "sev": "info", "label": "業界",
-        "body": "Apple は営業秘密の窃取で OpenAI を提訴していたが、OpenAI はハードウェア計画の妨害を狙い供給元に圧力をかけたと主張。Apple は反訴を目くらましと反論。", "src": "TechCrunch", "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/" }
-    ] }
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Drupal コアに「極めて重大」な乗っ取り脆弱性、悪用確認で CISA が KEV に追加",
+          "sev": "crit",
+          "label": "悪用確認",
+          "body": "CVE-2026-136716。インストールが不完全など特殊な状態のサイトで乗っ取りが可能になる。修正版は 11.4.14 / 11.3.23 / 10.6.23 で、サポート終了版には修正がない。連邦機関の対応期限は11月30日。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
+        },
+        {
+          "title": "CISA が10件を KEV に追加、Mitel MiCollab(CVSS 10.0)や Xen Orchestra(9.8)など",
+          "sev": "crit",
+          "label": "CVSS 10.0",
+          "body": "Mitel MiCollab の複数脆弱性に加え、Vates Xen Orchestra(9.8)、HPE Juniper Session Smart(9.8)、Danfoss AK-SM 800A(9.9)などで悪用が確認された。該当製品は至急パッチ適用を。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
+        },
+        {
+          "title": "VMware vCenter に認証回避の脆弱性、ゼロデイとして悪用されていた",
+          "sev": "crit",
+          "label": "CVSS 9.8",
+          "body": "CVE-2026-123890。vCenter 8.0/9.0/9.1 のディレクトリサービスに存在し、Google は中国関連とみられる攻撃者が9月に悪用したと報告。回避策はなくパッチ適用が必要。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "1Password、従業員の GitHub アカウント侵害でソースコードと一部顧客の管理データが流出",
+          "sev": "high",
+          "label": "影響大",
+          "body": "11月19日ごろに侵害され、非公開リポジトリのコピーや、一部顧客の氏名・メールアドレス等が取得された。保管庫の中身は無事で、同社はトークン失効や認証情報の更新を実施。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
+        },
+        {
+          "title": "米財務省 FinCEN で不正アクセス、一部システムを停止し提出期限を延長",
+          "sev": "high",
+          "label": "影響大",
+          "body": "一部システムへの不正アクセスを受け予防的に停止した。データ閲覧の有無や攻撃者は未公表で、一部の提出期限は12月30日に延長された。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "アルバニアで首相退陣を求める大規模デモ、警察と衝突",
+          "sev": "info",
+          "label": "国際",
+          "body": "独立記念日にティラナで数千人が汚職疑惑や生活苦を訴え、ラマ首相の辞任を要求。政府は汚職疑惑を否定している。",
+          "src": "Open Chronicle(Reuters 報道の要約)",
+          "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/"
+        },
+        {
+          "title": "英労働年金省にサイバー攻撃、一部の給付・年金サービスが停止",
+          "sev": "info",
+          "label": "国際",
+          "body": "同省はインシデントを認めたが、給付や年金の支払いは通常どおり続くと説明。攻撃者は不明。",
+          "src": "Open Chronicle(Reuters 報道の要約)",
+          "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/"
+        },
+        {
+          "title": "豪ビクトリア州議会選、保守連合が圧勝し12年続いた労働党政権が終了へ",
+          "sev": "info",
+          "label": "国際",
+          "body": "ジェス・ウィルソン氏が州首相に就任する見通しで、現職首相は敗北を認めた。開票は続いている。",
+          "src": "Open Chronicle(ABC News 報道の要約)",
+          "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "flowers": [
+        {
+          "title": "冬桜",
+          "label": "見頃",
+          "body": "例年10月下旬〜12月中旬に咲く冬桜の名所。里山の紅葉と一緒に楽しめる時期にあたります。見頃は年により前後するため、訪問前に公園の最新情報の確認をおすすめします。",
+          "places": [
+            [
+              "城峯公園",
+              "埼玉県・神川町"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f7d3dc",
+            "deep": "#e58aa6",
+            "notch": true,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://report.iko-yo.net/articles/34152"
+        }
+      ],
+      "emptyText": "今日確認できた見頃情報はありません"
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": [
+        {
+          "title": "青山ファーマーズマーケット",
+          "sev": "info",
+          "label": "野菜",
+          "body": "国連大学前の広場で開かれる、生産者から直接野菜や加工品を買える週末マルシェ。11月下旬も味噌の試食・販売など出店企画が行われている。",
+          "place": "渋谷区・国連大学前広場",
+          "when": "毎週末(土日)",
+          "url": "https://eleminist.com/article/4897"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "books": [],
+      "emptyText": "今日確認できたおすすめ情報はありません"
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Anthropic、コード変更を AI が確認・修正・承認する「Claude Ship」を発表",
+          "sev": "info",
+          "label": "モデル",
+          "body": "コードレビューは一般提供、PR Steward と Claude Approvals は Team/Enterprise 向けベータ。チームが定めた方針の範囲で定型的な変更を自動承認できる。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+        },
+        {
+          "title": "Nvidia、東南アジア4か国向けサーバー出荷を一時停止",
+          "sev": "info",
+          "label": "規制",
+          "body": "米輸出規制の順守確認のため、パートナーにマレーシア・シンガポール・タイ・インドネシア向け出荷停止を要請したと報じられた。中国企業による遠隔利用の抜け穴への取り締まりが背景。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        },
+        {
+          "title": "42州の司法長官、Character.AI のユーザーチャット売却に待ったを要請",
+          "sev": "info",
+          "label": "規制",
+          "body": "破産手続き中の同社が2,100万超のアカウントに紐づく会話データを競売にかけることに対し、プライバシー方針に反するとして裁判所に差し止めを求めた。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+        },
+        {
+          "title": "OpenAI、Apple の訴えに反訴 仕入先への圧力などを主張",
+          "sev": "info",
+          "label": "業界",
+          "body": "Apple は営業秘密の窃取で OpenAI を提訴していたが、OpenAI はハードウェア計画の妨害を狙い供給元に圧力をかけたと主張。Apple は反訴を目くらましと反論。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        }
+      ]
+    }
   ]
 }
