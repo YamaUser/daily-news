@@ -15,9 +15,6 @@ JST = timezone(timedelta(hours=9))
 SERIES = [
     ("日経平均", "^N225", "JPY"),
     ("S&P500", "^GSPC", "pt"),
-    # eMAXIS Slim 全世界株式(オール・カントリー) の基準価額。
-    # 取得できない場合は代替として MAXIS 全世界株式 ETF (2559.T) を使う。
-    ("オルカン 基準価額", ["0331418A.T", "2559.T"], "JPY"),
     ("金 (USD/oz)", "GC=F", "USD"),
 ]
 
