@@ -1,0 +1,213 @@
+{
+  "date": "2026-11-30",
+  "generated": "2026-11-30 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "GeoServer の2件の脆弱性が悪用され、CISAがKEVに追加",
+          "sev": "crit",
+          "label": "悪用確認",
+          "body": "認証不要でファイル読み取りや認可回避ができる CVE-2026-120705(CVSS 8.6)と CVE-2026-129243(CVSS 8.8)が実際に攻撃され、CISA が11月27日にKEVへ追加しました。連鎖させると認証なしのRCEが可能とされ、2.27.7/2.28.6/3.0.2 への更新が必要です。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "米空軍のクラウド基盤「Cloud One」に不正侵入",
+          "sev": "high",
+          "label": "影響大",
+          "body": "運用・兵站・整備・人事情報などを支える基盤にハッカーが侵入しました。匿名の情報筋によれば機密や任務上重要なシステムへの影響はなく、脅威は封じ込め済みで、国家安全保障会議などが調査しています。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+        },
+        {
+          "title": "FIFAがサイバー攻撃を受け個人・業務情報にアクセスされたと公表",
+          "sev": "high",
+          "label": "影響大",
+          "body": "FIFAは「限定的な個人・業務情報」にアクセスされたとして捜査当局と連携しています。発生時期や流出内容は明らかにしておらず、犯行声明を出したグループも現れています。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "スペインで総選挙、サンチェス政権の存続を問う",
+          "sev": "info",
+          "label": "国際",
+          "body": "サンチェス首相が前倒しで実施した総選挙の投票が29日に行われました。社会労働党主導の政権と、フェイホー氏率いる保守勢力および極右ボックスが争っています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election"
+        },
+        {
+          "title": "コンゴ民主共和国のエボラ流行、死者が6,000人超に",
+          "sev": "info",
+          "label": "国際",
+          "body": "政府統計で死者は6,025人、確認感染者は12,254人に上り、同国で過去最悪の流行となっています。原因のブンディブギョ株には承認済みのワクチンも特効薬もなく、ウガンダがmRNAワクチンを試験中です。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+        },
+        {
+          "title": "イラン通貨が1ドル=300万リアルを突破",
+          "sev": "info",
+          "label": "経済",
+          "body": "戦争や制裁、港湾封鎖などの影響で、1週間前の約260万リアルからさらに下落しました。インフレ率は前年比88.7%に達しています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "サザンカ",
+          "label": "見頃",
+          "body": "国営昭和記念公園では、原っぱ東側の園路沿いや20番交差点などで引き続き開花中です(11月26日更新の花だより)。冬の公園を彩る定番の花です。",
+          "places": [
+            [
+              "国営昭和記念公園(原っぱ東側園路沿いほか)",
+              "東京都・立川市"
+            ]
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Camellia_sasanqua_%28flower%29.jpg/330px-Camellia_sasanqua_%28flower%29.jpg",
+            "credit": "Alpsdake / CC BY-SA 4.0",
+            "link": "https://commons.wikimedia.org/wiki/File:Camellia_sasanqua_(flower).jpg"
+          },
+          "art": {
+            "petals": 5,
+            "color": "#f4b6c8",
+            "deep": "#d9648a",
+            "notch": true,
+            "bg": "#e4efe4"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77558/"
+        },
+        {
+          "title": "コウテイダリア(皇帝ダリア)",
+          "label": "開花中",
+          "body": "昭和記念公園のダリアの庭で開花中と案内されています。氷点下まで冷え込むと傷みやすいため、早めの訪問がおすすめです。",
+          "places": [
+            [
+              "国営昭和記念公園(ダリアの庭)",
+              "東京都・立川市"
+            ]
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Dahlia_imperialis%2C_blomme%2C_Haenertsburg%2C_a.jpg/330px-Dahlia_imperialis%2C_blomme%2C_Haenertsburg%2C_a.jpg",
+            "credit": "JMK / CC BY-SA 4.0",
+            "link": "https://commons.wikimedia.org/wiki/File:Dahlia_imperialis,_blomme,_Haenertsburg,_a.jpg"
+          },
+          "art": {
+            "petals": 8,
+            "color": "#e9b6e0",
+            "deep": "#b05fa6",
+            "notch": false,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77558/"
+        },
+        {
+          "title": "ヒイラギ",
+          "label": "開花中",
+          "body": "昭和記念公園の原っぱ南売店周辺で開花中と案内されています。小さく控えめな花なので、近づいて探してみると見つけやすいです。",
+          "places": [
+            [
+              "国営昭和記念公園(原っぱ南売店周辺)",
+              "東京都・立川市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 4,
+            "color": "#fbfaf0",
+            "deep": "#cfd8b0",
+            "notch": false,
+            "bg": "#dfeadf"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77558/"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": []
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日確認できたおすすめ書籍はありません",
+      "books": [
+        {
+          "title": "ハードチョイス",
+          "author": "森 正弥",
+          "body": "丸善 丸の内本店のビジネス書ランキングで経営部門1位となった一冊です(文藝春秋)。",
+          "why": "書店ランキングで経営書の首位",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+          "cover": ""
+        },
+        {
+          "title": "システムゼロ",
+          "author": "池田 朋弘/尾原 和啓",
+          "body": "丸善 丸の内本店の経営部門2位に入った一冊です(PHP研究所)。",
+          "why": "経営部門で上位の売れ筋",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "S&P、Nvidiaの格下げを検討 ガバナンスと後継体制を問題視",
+          "sev": "info",
+          "label": "業界",
+          "body": "S&PはNvidiaをAAからAA-へ引き下げる可能性を示し、ジェンセン・フアンCEO の解任・復帰を受けた経営監督の弱さと後継計画の欠如を理由に挙げました。90日以内に結論を出す見通しです。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
+        },
+        {
+          "title": "インドのAIコーディング新興Rocket、12月31日に事業終了",
+          "sev": "info",
+          "label": "業界",
+          "body": "LovableやReplitの競合だったRocketは、資金調達が白紙となり運転資金も尽きかけたとして12月31日に閉鎖します。新規販売は停止済みで、利用者にはデータのバックアップを促しています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        },
+        {
+          "title": "Sakana AI、国産基盤モデル「Sawara」を開発へ",
+          "sev": "info",
+          "label": "モデル",
+          "body": "東京拠点のSakana AIは、小型版を2027年初頭、その後に大型版を出す計画です。CEOは製造業など産業用途に加え、サイバーセキュリティや防衛の国内需要も背景にあると述べています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        }
+      ]
+    }
+  ]
+}
