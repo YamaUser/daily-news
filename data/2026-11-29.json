@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated": "2026-11-29 11:20",
+  "generated": "2026-11-29 11:27",
   "sections": [
     {
       "id": "vuln",
@@ -8,28 +8,28 @@
       "emptyText": "新たな重大脆弱性の報告はありません",
       "items": [
         {
-          "title": "Drupal コアに「極めて重大」な乗っ取り脆弱性、悪用確認で CISA が KEV に追加",
+          "title": "Juniper Session Smart Conductor にルート権限のコマンド実行の脆弱性、悪用を確認",
+          "sev": "crit",
+          "label": "CVSS 9.8",
+          "body": "AutomatedProvisioner サービスのOSコマンドインジェクション(CVE-2026-103406)で、細工したSalt minion IDによりroot権限で任意コマンドを実行される恐れがあります。Juniperが悪用事例を確認し、CISAもKEVに追加しました。修正版は7.2.3、7.1.7、7.0.5です。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/"
+        },
+        {
+          "title": "Drupal コアにサイト乗っ取りの脆弱性、実際に悪用されKEV入り",
           "sev": "crit",
           "label": "悪用確認",
-          "body": "CVE-2026-136716。インストールが不完全など特殊な状態のサイトで乗っ取りが可能になる。修正版は 11.4.14 / 11.3.23 / 10.6.23 で、サポート終了版には修正がない。連邦機関の対応期限は11月30日。",
+          "body": "インストーラ関連の不備(CVE-2026-136716)で、サイトを乗っ取られる恐れがあります。11.4.14、11.3.23、10.6.23で修正され、サポート終了の系統には修正がありません。CISAは連邦機関に11月30日までの対処を求めています。",
           "src": "The Hacker News",
           "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
         },
         {
-          "title": "CISA が10件を KEV に追加、Mitel MiCollab(CVSS 10.0)や Xen Orchestra(9.8)など",
+          "title": "CISAが10件をKEVに追加:Mitel MiCollab、Vates Xen Orchestra、Danfossなど",
           "sev": "crit",
           "label": "CVSS 10.0",
-          "body": "Mitel MiCollab の複数脆弱性に加え、Vates Xen Orchestra(9.8)、HPE Juniper Session Smart(9.8)、Danfoss AK-SM 800A(9.9)などで悪用が確認された。該当製品は至急パッチ適用を。",
+          "body": "Mitel MiCollabのコマンドインジェクション(CVSS 10.0)、Xen Orchestraの認証バイパス(9.8)、Danfoss AK-SM 800Aのコマンド実行(9.9)などが悪用確認済みとして追加されました。MiCollabは10.3.0.18で修正されています。",
           "src": "The Hacker News",
           "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
-        },
-        {
-          "title": "VMware vCenter に認証回避の脆弱性、ゼロデイとして悪用されていた",
-          "sev": "crit",
-          "label": "CVSS 9.8",
-          "body": "CVE-2026-123890。vCenter 8.0/9.0/9.1 のディレクトリサービスに存在し、Google は中国関連とみられる攻撃者が9月に悪用したと報告。回避策はなくパッチ適用が必要。",
-          "src": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html"
         }
       ]
     },
@@ -39,20 +39,28 @@
       "emptyText": "大きなインシデントの報道はありません",
       "items": [
         {
-          "title": "1Password、従業員の GitHub アカウント侵害でソースコードと一部顧客の管理データが流出",
+          "title": "1Password、従業員のGitHubアカウント侵害で顧客情報とソースコードが流出",
           "sev": "high",
           "label": "影響大",
-          "body": "11月19日ごろに侵害され、非公開リポジトリのコピーや、一部顧客の氏名・メールアドレス等が取得された。保管庫の中身は無事で、同社はトークン失効や認証情報の更新を実施。",
-          "src": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
+          "body": "攻撃者が侵害した従業員のGitHubアカウントから、名前やメールアドレスなどの顧客記録とソースコードを盗みました。保管庫と暗号鍵には触れられていないとされ、フィッシングへの注意が呼びかけられています。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/"
         },
         {
-          "title": "米財務省 FinCEN で不正アクセス、一部システムを停止し提出期限を延長",
+          "title": "SAPが不正アクセスを確認、盗まれたトークンでGitHub上のソースが改変か",
           "sev": "high",
-          "label": "影響大",
-          "body": "一部システムへの不正アクセスを受け予防的に停止した。データ閲覧の有無や攻撃者は未公表で、一部の提出期限は12月30日に延長された。",
-          "src": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"
+          "label": "サプライチェーン",
+          "body": "開発基盤が狙われ、盗まれた従業員トークンでソースコードが複製・改変されたと報じられています。SAPは顧客データへの不正アクセスの証拠はないとし、署名鍵の交換などの対応を進めています。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
+        },
+        {
+          "title": "米財務省FinCENがサイバー侵入を受け一部システムを停止",
+          "sev": "high",
+          "label": "政府機関",
+          "body": "限定的なシステムへの不正アクセスを受けて一部サービスが止まり、報告期限が延長されました。責任の所在やデータ流出の有無は公表されていません。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/"
         }
       ]
     },
@@ -61,28 +69,36 @@
       "title": "世界のホットニュース",
       "items": [
         {
-          "title": "アルバニアで首相退陣を求める大規模デモ、警察と衝突",
+          "title": "豪ビクトリア州議会選、与党労働党が大敗し12年ぶりに政権交代",
           "sev": "info",
           "label": "国際",
-          "body": "独立記念日にティラナで数千人が汚職疑惑や生活苦を訴え、ラマ首相の辞任を要求。政府は汚職疑惑を否定している。",
-          "src": "Open Chronicle(Reuters 報道の要約)",
-          "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/"
+          "body": "自由党・国民党連合が過半数を獲得し、自由党のジェス・ウィルソン党首が同州初の女性首相になる見通しです。極右ワン・ネーションが地方で伸びたことも注目されています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election"
         },
         {
-          "title": "英労働年金省にサイバー攻撃、一部の給付・年金サービスが停止",
+          "title": "ホルムズ海峡東方でタンカーが機雷に触れ炎上、イエメンでも戦闘続く",
           "sev": "info",
           "label": "国際",
-          "body": "同省はインシデントを認めたが、給付や年金の支払いは通常どおり続くと説明。攻撃者は不明。",
-          "src": "Open Chronicle(Reuters 報道の要約)",
-          "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/"
+          "body": "イラン海軍は、タンカーが機雷に触れて火災になったと発表しました。イエメンではフーシ派がサウジの重要インフラへの攻撃を主張し、連合軍も反撃したとしています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues"
         },
         {
-          "title": "豪ビクトリア州議会選、保守連合が圧勝し12年続いた労働党政権が終了へ",
+          "title": "ロシアとウクライナがエネルギー施設を相互攻撃、民間人10人以上が死亡",
           "sev": "info",
           "label": "国際",
-          "body": "ジェス・ウィルソン氏が州首相に就任する見通しで、現職首相は敗北を認めた。開票は続いている。",
-          "src": "Open Chronicle(ABC News 報道の要約)",
-          "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/"
+          "body": "ウクライナが露の製油所などを攻撃し、ロシアはキーウの変電所などを攻撃しました。ロシア側の無人機攻撃で少なくとも10人が亡くなったとされます。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+        },
+        {
+          "title": "ネタニヤフ首相、ライバルのアイゼンコット氏に首相職の交代制を提案",
+          "sev": "info",
+          "label": "国際",
+          "body": "暫定首相のネタニヤフ氏が、組閣を任されたアイゼンコット氏に首相職の輪番を提案しました。アイゼンコット氏は誠意を試すため直ちに協議したいとし、日曜に会談する予定です。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
         }
       ]
     },
@@ -91,49 +107,82 @@
       "title": "いま見頃の花",
       "flowers": [
         {
-          "title": "冬桜",
+          "title": "サザンカ",
           "label": "見頃",
-          "body": "例年10月下旬〜12月中旬に咲く冬桜の名所。里山の紅葉と一緒に楽しめる時期にあたります。見頃は年により前後するため、訪問前に公園の最新情報の確認をおすすめします。",
+          "body": "国営昭和記念公園では、原っぱ東側の園路沿いや20番交差点などで開花中です(11月26日更新の花だより)。冬の公園を彩る定番の花です。",
           "places": [
             [
-              "城峯公園",
-              "埼玉県・神川町"
+              "国営昭和記念公園(原っぱ東側園路沿いほか)",
+              "東京都・立川市"
             ]
           ],
-          "image": null,
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Camellia_sasanqua_%28flower%29.jpg/330px-Camellia_sasanqua_%28flower%29.jpg",
+            "credit": "Alpsdake / CC BY-SA 4.0",
+            "link": "https://commons.wikimedia.org/wiki/File:Camellia_sasanqua_(flower).jpg"
+          },
           "art": {
             "petals": 5,
-            "color": "#f7d3dc",
-            "deep": "#e58aa6",
+            "color": "#f4b6c8",
+            "deep": "#d9648a",
             "notch": true,
+            "bg": "#e4efe4"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77558/"
+        },
+        {
+          "title": "コウテイダリア(皇帝ダリア)",
+          "label": "開花中",
+          "body": "昭和記念公園のダリアの庭で開花中と案内されています。氷点下まで冷え込むと傷みやすいため、早めの訪問がおすすめです。",
+          "places": [
+            [
+              "国営昭和記念公園(ダリアの庭)",
+              "東京都・立川市"
+            ]
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Dahlia_imperialis%2C_blomme%2C_Haenertsburg%2C_a.jpg/330px-Dahlia_imperialis%2C_blomme%2C_Haenertsburg%2C_a.jpg",
+            "credit": "JMK / CC BY-SA 4.0",
+            "link": "https://commons.wikimedia.org/wiki/File:Dahlia_imperialis,_blomme,_Haenertsburg,_a.jpg"
+          },
+          "art": {
+            "petals": 8,
+            "color": "#e9b6e0",
+            "deep": "#b05fa6",
+            "notch": false,
             "bg": "#dfeaf5"
           },
-          "url": "https://report.iko-yo.net/articles/34152"
+          "url": "https://www.showakinen-koen.jp/hanadayori/77558/"
         }
-      ],
-      "emptyText": "今日確認できた見頃情報はありません"
+      ]
     },
     {
       "id": "event",
       "title": "都内イベント",
       "emptyText": "直近の該当イベントは見つかりませんでした",
-      "items": [
-        {
-          "title": "青山ファーマーズマーケット",
-          "sev": "info",
-          "label": "野菜",
-          "body": "国連大学前の広場で開かれる、生産者から直接野菜や加工品を買える週末マルシェ。11月下旬も味噌の試食・販売など出店企画が行われている。",
-          "place": "渋谷区・国連大学前広場",
-          "when": "毎週末(土日)",
-          "url": "https://eleminist.com/article/4897"
-        }
-      ]
+      "items": []
     },
     {
       "id": "book",
       "title": "おすすめビジネス書",
-      "books": [],
-      "emptyText": "今日確認できたおすすめ情報はありません"
+      "books": [
+        {
+          "title": "「働きがい」は仕組み化できる",
+          "author": "田中 雅也/大澤 尚也",
+          "body": "従業員の働きがいを、個人の熱意に頼らず仕組みで高めるための考え方をまとめた本です。",
+          "why": "丸善 丸の内本店のビジネス(経営)週間1位(11/5〜11/11)",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/111600231/",
+          "cover": ""
+        },
+        {
+          "title": "全部、AIに丸投げした。",
+          "author": "大塚 あみ",
+          "body": "仕事や暮らしをAIに任せる体験を描いた一冊で、2週連続でランキング10位に入っています。",
+          "why": "AI活用の関心の高さを映す話題書(丸善 丸の内本店ランキング)",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/111600231/",
+          "cover": ""
+        }
+      ]
     },
     {
       "id": "market",
@@ -145,36 +194,36 @@
       "title": "AI関連",
       "items": [
         {
-          "title": "Anthropic、コード変更を AI が確認・修正・承認する「Claude Ship」を発表",
+          "title": "OpenAI、Appleに反訴:ハード参入を妨げる「ベンダーへの不当な圧力」を主張",
           "sev": "info",
-          "label": "モデル",
-          "body": "コードレビューは一般提供、PR Steward と Claude Approvals は Team/Enterprise 向けベータ。チームが定めた方針の範囲で定型的な変更を自動承認できる。",
+          "label": "訴訟",
+          "body": "7月のAppleによる営業秘密の訴えに対し、OpenAIはAppleがベンダーに取引をやめるよう圧力をかけ、雇用条件でも人材獲得を制限したと主張しています。",
           "src": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
         },
         {
-          "title": "Nvidia、東南アジア4か国向けサーバー出荷を一時停止",
+          "title": "Nvidia、東南アジア向けサーバー出荷を一時停止",
           "sev": "info",
           "label": "規制",
-          "body": "米輸出規制の順守確認のため、パートナーにマレーシア・シンガポール・タイ・インドネシア向け出荷停止を要請したと報じられた。中国企業による遠隔利用の抜け穴への取り締まりが背景。",
+          "body": "米国の輸出規則の順守を確認するため、マレーシア、シンガポール、タイ、インドネシア向けの出荷を止めるよう、パートナー企業に伝えたと報じられています。背景には、中国企業による遠隔利用の抜け道を米国がふさいだことがあります。",
           "src": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
         },
         {
-          "title": "42州の司法長官、Character.AI のユーザーチャット売却に待ったを要請",
+          "title": "ChatGPT、ChatとWorkを統合し利用枠も共通化へ",
           "sev": "info",
-          "label": "規制",
-          "body": "破産手続き中の同社が2,100万超のアカウントに紐づく会話データを競売にかけることに対し、プライバシー方針に反するとして裁判所に差し止めを求めた。",
+          "label": "製品",
+          "body": "一部のProユーザーへ段階展開が始まり、12月に拡大する予定です。ヘビーユーザーは上限に早く達する場合があるとOpenAIは説明しています。",
           "src": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
         },
         {
-          "title": "OpenAI、Apple の訴えに反訴 仕入先への圧力などを主張",
+          "title": "Anthropic、「Claudeは仕事を妨害するよう訓練された」との指摘を否定",
           "sev": "info",
           "label": "業界",
-          "body": "Apple は営業秘密の窃取で OpenAI を提訴していたが、OpenAI はハードウェア計画の妨害を狙い供給元に圧力をかけたと主張。Apple は反訴を目くらましと反論。",
+          "body": "広報担当は否定し、苦情の原因は長い作業中にClaudeが慎重になりすぎたり、自ら作った規則に固執したりすることだと説明しました。",
           "src": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
         }
       ]
     }
