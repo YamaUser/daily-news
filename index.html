@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Morning Digest</title>
+<style>
+/* Layout: 1カラムの読み物。上部固定ヘッダー(日付タブ+カテゴリ)、下にカテゴリごとのカード列 */
+:root{
+  --bg:#f3f4f6; --card:#ffffff; --text:#1b1e24; --sub:#636874; --line:#e1e3e8; --chip:#e8eaef;
+  --accent:#2c5bd0; --crit:#c62828; --high:#d26200; --up:#0a8a4a; --down:#c62828; --area:rgba(44,91,208,.12);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){ :root{
+  --bg:#111317; --card:#1b1e23; --text:#eceef2; --sub:#9aa0ab; --line:#2c3038; --chip:#262a31;
+  --accent:#7ea3ff; --crit:#ff6b6b; --high:#ffa94d; --up:#4cd18a; --down:#ff6b6b; --area:rgba(126,163,255,.16); color-scheme:dark } }
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+  font-size:15px;line-height:1.6;-webkit-text-size-adjust:100%}
+.pad{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.brand{display:flex;justify-content:space-between;align-items:baseline;padding-block:12px 0;max-width:760px;margin:0 auto}
+.brand h1{font-size:19px;margin:0;letter-spacing:.02em}
+.brand small{color:var(--sub);font-size:12px}
+.days,.toc{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:760px;margin:0 auto}
+.days{padding-block:8px 0}
+.days button{flex:0 0 auto;border:0;background:transparent;color:var(--sub);font:inherit;font-size:13px;
+  padding:6px 10px 8px;border-bottom:2px solid transparent;cursor:pointer}
+.days button.on{color:var(--text);font-weight:600;border-color:var(--accent)}
+.toc{padding-block:10px}
+.toc a{flex:0 0 auto;background:var(--chip);color:var(--text);text-decoration:none;font-size:12px;padding:5px 11px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding-block:0 40px}
+.notice{font-size:12px;color:var(--sub);background:var(--chip);border-radius:8px;padding:8px 10px;margin:12px 0 0}
+section{margin-top:26px;scroll-margin-top:130px}
+section h2{font-size:16px;margin:0 0 10px;display:flex;align-items:baseline;gap:8px}
+section h2::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--accent);align-self:center}
+section h2 .n{color:var(--sub);font-weight:400;font-size:12px}
+.list{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
+.card h3{font-size:15px;margin:0 0 4px;line-height:1.45;text-wrap:balance}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.none{color:var(--sub);font-size:13px;padding:4px 2px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:8px;font-size:12px;color:var(--sub)}
+.meta a{color:var(--accent);text-decoration:none}
+.tag{font-size:11px;font-weight:600;padding:0 7px;border-radius:4px;border:1px solid currentColor}
+.tag.crit{color:var(--crit)} .tag.high{color:var(--high)} .tag.info{color:var(--accent)}
+.flower{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:start}
+.flower .img{width:96px;aspect-ratio:1;border-radius:8px;overflow:hidden;max-width:100%;background:var(--chip)}
+.flower .img img,.flower .img svg{display:block;width:100%;height:100%;object-fit:cover}
+.flower .cap{font-size:10px;color:var(--sub);text-align:center;margin-top:2px;word-break:break-all}
+.flower .cap a{color:var(--sub)}
+.place{margin:6px 0 0;padding:0;list-style:none;font-size:13px}
+.place li{padding:3px 0;border-top:1px dashed var(--line)}
+.seg{display:inline-flex;background:var(--chip);border-radius:8px;padding:2px;margin-bottom:8px}
+.seg button{border:0;background:transparent;color:var(--sub);font:inherit;font-size:12px;padding:4px 12px;border-radius:6px;cursor:pointer}
+.seg button.on{background:var(--card);color:var(--text);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.mkt-grid{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){ .mkt-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.mkt-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.mkt-head .nm{font-size:13px;color:var(--sub)}
+.mkt-head .v{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+.chg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .down{color:var(--down)}
+.chart{display:block;width:100%;height:auto;margin-top:6px}
+.chart text{fill:var(--sub);font-size:10px;font-variant-numeric:tabular-nums}
+.book{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px}
+.book .cover{height:72px;border-radius:4px;background:var(--chip);border:1px solid var(--line);color:var(--sub);
+  font-size:10px;display:flex;align-items:flex-end;padding:4px;overflow:hidden}
+.book .cover img{width:100%;height:100%;object-fit:cover}
+.empty{color:var(--sub);text-align:center;padding:60px 0;font-size:14px}
+footer{color:var(--sub);font-size:11px;text-align:center;padding-block:10px 30px}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <div class="pad"><div class="brand"><h1>Morning Digest</h1><small id="gen"></small></div></div>
+  <div class="pad"><div class="days" id="days"></div></div>
+  <div class="pad"><nav class="toc" id="toc"></nav></div>
+</header>
+<div class="pad"><main id="main"><div class="empty">読み込み中…</div></main></div>
+<footer class="pad">毎朝 6:00 更新 ・ 過去5日分を保持</footer>
+
+<script>
+// データ: data/index.json(日付一覧) / data/YYYY-MM-DD.json(記事) / data/market.json(1年分の株価)
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const safeUrl = u => /^https?:\/\//.test(u||"") ? u : "";
+const WD = "日月火水木金土";
+const PERIODS = {"1M":21,"3M":63,"6M":126,"1Y":9999};
+let period = "1Y", MARKET = null;
+const cache = {};
+
+async function getJSON(path){
+  const r = await fetch(path + "?v=" + Date.now(), {cache:"no-store"});
+  if(!r.ok) throw new Error(path + " " + r.status);
+  return r.json();
+}
+
+const DEFAULT_ART = {petals:6,color:"#f2b6c9",deep:"#d77f9c",bg:"#e4ecf2"};
+function flowerSVG(a){
+  a = Object.assign({}, DEFAULT_ART, a||{});
+  const P=[], n=a.petals;
+  for(let i=0;i<n;i++){ const r=360/n*i;
+    P.push(`<ellipse cx="50" cy="${a.notch?29:27}" rx="${n>6?9:15}" ry="${n>6?22:20}" fill="${a.color}" stroke="${a.deep}" stroke-width=".8" transform="rotate(${r} 50 50)"/>`);
+    if(a.notch) P.push(`<path d="M46 9 L50 15 L54 9 Z" fill="${a.bg}" transform="rotate(${r} 50 50)"/>`); }
+  const dots=[...Array(12)].map((_,i)=>{const t=i/12*Math.PI*2;return `<circle cx="${50+Math.cos(t)*7}" cy="${50+Math.sin(t)*7}" r="1.6" fill="#e0a800"/>`}).join("");
+  return `<svg viewBox="0 0 100 100" role="img" aria-label="花のイメージ"><rect width="100" height="100" fill="${a.bg}"/>
+    <path d="M50 100 Q55 80 50 65" stroke="#5b8a4a" stroke-width="3" fill="none"/>${P.join("")}
+    <circle cx="50" cy="50" r="8" fill="#f6d65a"/>${dots}</svg>`;
+}
+// 写真の読み込みに失敗したらイラストに切り替える
+function imgFallback(el){ const box=el.parentNode; box.innerHTML=flowerSVG(JSON.parse(box.dataset.art||"{}")); }
+
+function chartSVG(values, dates){
+  const W=340,H=150,L=4,R=50,T=10,B=22, mn=Math.min(...values), mx=Math.max(...values), n=values.length;
+  const x=i=>L+i*(W-L-R)/Math.max(n-1,1), y=v=>T+(mx-v)/((mx-mn)||1)*(H-T-B);
+  const up = values[n-1]>=values[0], col = up?"var(--up)":"var(--down)";
+  const line = values.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
+  const grid = [mx,(mx+mn)/2,mn].map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-dasharray="2 3"/>
+    <text x="${W-R+4}" y="${y(v)+3}">${Math.round(v).toLocaleString()}</text>`).join("");
+  let ticks="", lastM=-1; const step = n>130?3:1;
+  dates.forEach((s,i)=>{ const d=new Date(s), m=d.getMonth(); if(lastM>=0 && m!==lastM && m%step===0 && x(i)>22 && x(i)<W-R-14){
+      ticks+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle">${m===0?d.getFullYear()+"/":""}${m+1}月</text>`; } lastM=m; });
+  return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="価格推移">${grid}
+    <polygon points="${x(0)},${H-B} ${line} ${x(n-1)},${H-B}" fill="var(--area)"/>
+    <polyline points="${line}" fill="none" stroke="${col}" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="${x(n-1)}" cy="${y(values[n-1])}" r="3" fill="${col}"/>${ticks}</svg>`;
+}
+function fmtVal(v, unit){
+  if(unit==="JPY") return Math.round(v).toLocaleString()+" 円";
+  if(unit==="USD") return "$"+Math.round(v).toLocaleString();
+  return v.toLocaleString(undefined,{maximumFractionDigits:2});
+}
+function pct(a,b){ const p=(a-b)/b*100, up=p>=0; return `<span class="${up?"up":"down"}">${up?"▲":"▼"}${Math.abs(p).toFixed(2)}%</span>`; }
+
+function renderMarket(){
+  if(!MARKET) return `<div class="none">マーケットデータを取得できませんでした</div>`;
+  const k = PERIODS[period];
+  return `<div class="seg">${Object.keys(PERIODS).map(p=>`<button data-p="${p}" class="${p===period?"on":""}">${p}</button>`).join("")}</div>
+  <div class="mkt-grid">${MARKET.series.map(m=>{
+    if(!m.values || m.values.length<2) return `<div class="card"><div class="mkt-head"><span class="nm">${esc(m.name)}</span></div><div class="none">データなし</div></div>`;
+    const v=m.values.slice(-k), d=m.dates.slice(-k), last=v[v.length-1];
+    return `<div class="card"><div class="mkt-head"><span class="nm">${esc(m.name)}</span><span class="v">${fmtVal(last,m.unit)}</span></div>
+      <div class="chg"><span>前日比 ${pct(last, m.values[m.values.length-2])}</span><span>${period} ${pct(last, v[0])}</span>
+      <span>高値 ${fmtVal(Math.max(...v),m.unit)}</span><span>${esc(d[d.length-1])}</span></div>${chartSVG(v,d)}</div>`; }).join("")}</div>`;
+}
+
+function renderSection(s){
+  let body="", count="";
+  if(s.market){ count = MARKET ? `${esc(MARKET.updated||"")} 時点` : ""; body=`<div id="mkt">${renderMarket()}</div>`; }
+  else if(s.flowers){ count=s.flowers.length+"件";
+    body=s.flowers.map(f=>{ const img=f.image&&safeUrl(f.image.url);
+      return `<div class="card flower"><div><div class="img" data-art='${esc(JSON.stringify(f.art||{}))}'>${img?`<img src="${esc(img)}" alt="${esc(f.title)}" loading="lazy" onerror="imgFallback(this)">`:flowerSVG(f.art)}</div>
+      <div class="cap">${img?(f.image.credit?`<a href="${esc(safeUrl(f.image.link)||img)}">${esc(f.image.credit)}</a>`:"写真"):"イメージ"}</div></div>
+      <div style="min-width:0"><h3>${esc(f.title)} <span class="tag info">${esc(f.label)}</span></h3><p>${esc(f.body)}</p>
+      <ul class="place">${(f.places||[]).map(([n,a])=>`<li><b>${esc(n)}</b>(${esc(a)})</li>`).join("")}</ul>
+      ${safeUrl(f.url)?`<div class="meta"><a href="${esc(f.url)}">開花情報 ›</a></div>`:""}</div></div>`; }).join(""); }
+  else if(s.books){ count=s.books.length+"冊";
+    body=s.books.map(b=>`<div class="card book"><div class="cover">${safeUrl(b.cover)?`<img src="${esc(b.cover)}" alt="" loading="lazy">`:"BOOK"}</div><div style="min-width:0">
+      <h3>${esc(b.title)}</h3><p>${esc(b.author)} ・ ${esc(b.body)}</p>
+      <div class="meta"><span class="tag info">${esc(b.why)}</span>${safeUrl(b.url)?`<a href="${esc(b.url)}">詳細 ›</a>`:""}</div></div></div>`).join(""); }
+  else { const items=s.items||[]; count=items.length+"件";
+    body=items.map(it=>`<div class="card"><h3>${esc(it.title)}</h3><p>${esc(it.body)}</p>
+      <div class="meta"><span class="tag ${esc(it.sev||"info")}">${esc(it.label)}</span>
+      ${it.when?`<span>${esc(it.when)}</span>`:""}${it.place?`<span>${esc(it.place)}</span>`:""}
+      ${it.src?`<span>${esc(it.src)}</span>`:""}${safeUrl(it.url)?`<a href="${esc(it.url)}">詳細 ›</a>`:""}</div></div>`).join("");
+    if(!items.length) body=`<div class="none">${esc(s.emptyText||"該当なし")}</div>`; }
+  return `<section id="${esc(s.id)}"><h2>${esc(s.title)} <span class="n">${count}</span></h2><div class="list">${body}</div></section>`;
+}
+
+async function show(k){
+  document.querySelectorAll(".days button").forEach(b=>b.classList.toggle("on", b.dataset.k===k));
+  try{
+    const d = cache[k] || (cache[k] = await getJSON(`data/${k}.json`));
+    $("#gen").textContent=`${d.generated} 更新`;
+    $("#toc").innerHTML=d.sections.map(s=>`<a href="#${esc(s.id)}">${esc(s.title)}</a>`).join("");
+    $("#main").innerHTML=(d.notice?`<div class="notice">${esc(d.notice)}</div>`:"") + d.sections.map(renderSection).join("");
+  }catch(e){
+    $("#main").innerHTML=`<div class="empty">${esc(k)} のダイジェストを読み込めませんでした</div>`; $("#toc").innerHTML=""; $("#gen").textContent="";
+  }
+}
+
+(async ()=>{
+  try{ MARKET = await getJSON("data/market.json"); }catch(e){ MARKET=null; }
+  let dates=[];
+  try{ dates = (await getJSON("data/index.json")).dates.slice(0,5); }catch(e){}
+  if(!dates.length){ $("#main").innerHTML=`<div class="empty">まだダイジェストがありません</div>`; return; }
+  $("#days").innerHTML=dates.map((k,i)=>{ const d=new Date(k+"T00:00:00");
+    return `<button data-k="${esc(k)}">${i===0?"最新 ":""}${d.getMonth()+1}/${d.getDate()}(${WD[d.getDay()]})</button>`; }).join("");
+  show(dates[0]);
+})();
+$("#days").addEventListener("click",e=>{const b=e.target.closest("button"); if(b) show(b.dataset.k);});
+$("#main").addEventListener("click",e=>{const b=e.target.closest(".seg button"); if(!b) return; period=b.dataset.p; $("#mkt").innerHTML=renderMarket();});
+</script>
+</body>
+</html>
