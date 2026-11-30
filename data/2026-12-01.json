@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-01",
+  "generated": "2026-12-01 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Drupalコアの重大脆弱性が悪用され、サイト乗っ取りの恐れ",
+          "sev": "crit",
+          "label": "CVSS 9.8・悪用確認",
+          "body": "Drupalが「不適切な例外条件の確認」に起因するコアの脆弱性(CVE-2026-136716)の悪用を確認した。install.phpを保護済みのサイトは影響を受けないが、攻撃者の詳細は不明。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        },
+        {
+          "title": "Cactiに未認証でコマンド実行される脆弱性、公開PoCの翌日から攻撃",
+          "sev": "crit",
+          "label": "悪用確認",
+          "body": "SQLインジェクションによりCacti Core 1.2.31で認証なしにコマンド実行が可能で、PoC公開の翌日(11/27)から約1,800回の攻撃が観測された。CVE番号は未付与でCVSSは8.8。修正は1.2.32で提供予定。ゲストアカウントの無効化などが緩和策。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "title": "Erlang/OTPのTLS実装に重大な欠陥、サーバーのなりすましが可能に",
+          "sev": "crit",
+          "label": "CVSS 9.1",
+          "body": "CVE-2026-124286により、攻撃者が正規サーバーになりすまし暗号化通信を傍受できる恐れがある。悪用は報じられておらず、OTP 29.0.3/28.5.0.9/27.3.4.14などで修正済み。TLS 1.3に限定すれば回避できる。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "英国の雇用年金省がサイバー攻撃を受け、一部サービスを停止",
+          "sev": "high",
+          "label": "影響大",
+          "body": "英政府で最大の支出を持つ同省が、不正アクセスの試みを受けたと公表し、予防措置として一部サービスを停止した。個人情報流出の証拠はなく、年金・給付金の支払いは通常どおり続いている。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
+        },
+        {
+          "title": "SAPが開発基盤への攻撃を確認、GitHubのソースコードが改ざん・複製か",
+          "sev": "high",
+          "label": "影響大",
+          "body": "従業員の認証トークンが悪用され、GitHub上のコードが複製・改変されたと報じられ、SAPは調査を認めた。署名鍵の交換などを実施したが、顧客データへの不正アクセスの証拠は今のところない。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
+        },
+        {
+          "title": "1Passwordが社内バックエンドへの不正アクセスを公表",
+          "sev": "high",
+          "label": "影響大",
+          "body": "従業員のGitHubアカウント経由で一部の顧客情報にアクセスされたが、パスワードなど保管庫の中身や鍵は侵害されていないとしている。利用者の対応は不要だが、フィッシングに注意が必要。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "ボリビア、ディーゼル値上げ抗議のストで全土に軍を展開",
+          "sev": "info",
+          "label": "国際",
+          "body": "運輸組合が無期限ストを開始し、政府は警察とともに軍を全国に配備した。ディーゼル価格は1リットル17.95から20.57ボリビアーノに上がった。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"
+        },
+        {
+          "title": "エストニア、ロシアとの国境検問所を少なくとも半年閉鎖",
+          "sev": "info",
+          "label": "国際",
+          "body": "タリン近郊のドローン工場への放火未遂をロシアの関与と見なし、ナルバなどの検問所を月曜19時から閉鎖する。ロシアは関与を否定し「新たな鉄のカーテン」と批判している。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
+        },
+        {
+          "title": "ロサンゼルスに避難警告、冬の嵐で豪雨・土砂災害の恐れ",
+          "sev": "info",
+          "label": "災害",
+          "body": "月曜夜から火曜にかけて豪雨や鉄砲水、土砂崩れの危険があり、パシフィック・パリセーズ周辺などに避難命令が出た。バス市長は非常事態を宣言し、在宅勤務を呼びかけた。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "サザンカ",
+          "label": "見頃",
+          "body": "国営昭和記念公園の花だより(11/26付)で、サザンカが咲いている花として紹介されている。",
+          "places": [
+            [
+              "国営昭和記念公園",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f3b6c8",
+            "deep": "#d9738f",
+            "notch": false,
+            "bg": "#e6efe2"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77558/"
+        },
+        {
+          "title": "ヒイラギ",
+          "label": "開花",
+          "body": "同じ花だよりで、サザンカとともにヒイラギが咲く花に挙げられている。",
+          "places": [
+            [
+              "国営昭和記念公園",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 4,
+            "color": "#f5f1e6",
+            "deep": "#cfc7a8",
+            "notch": false,
+            "bg": "#dfe9dc"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77558/"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": []
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "books": [
+        {
+          "title": "さあ、才能(じぶん)に目覚めよう 最新版",
+          "author": "ジム・クリフトン/ギャラップ",
+          "body": "オンラインの診断テスト用アクセスコードが付き、自分の強みを見つけて活かす方法を示す一冊。",
+          "why": "日経の本10月月間売上2位。マネジメントや人材育成に役立つ",
+          "url": "https://bookplus.nikkei.com/atcl/column/102400584/112400014/",
+          "cover": ""
+        },
+        {
+          "title": "Microsoft 365 Copilot活用大全",
+          "author": "アクセンチュア Copilot利活用推進チーム",
+          "body": "Word、Excel、PowerPoint、Outlook、Teamsでの実践的な使い方を、セキュリティにも配慮して解説する。",
+          "why": "日経の本10月月間売上3位。業務のAI活用の実践書",
+          "url": "https://bookplus.nikkei.com/atcl/column/102400584/112400014/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Anthropic、次期モデルの事前学習を1月へ延期、アモデイCEOは規制を提唱",
+          "sev": "info",
+          "label": "規制",
+          "body": "安全性・アライメント強化のため事前学習を少なくとも6週間遅らせ、100人超の技術者を安全関連業務へ移した。CEOは能力が一定水準に達したモデルを当局が止められる法整備などを求めている。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "title": "Amazon、AI搭載のオフィスアプリ「Quick Docs/Sheets/Slides」を発表",
+          "sev": "info",
+          "label": "製品",
+          "body": "AIエージェントがファイルの編集やコメント、変更履歴の記録を行える。Quick Docsは12月、SheetsとSlidesは来年1月にプレビュー開始で、料金は月額20ドルから。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        },
+        {
+          "title": "Google、検索履歴を使ったAI学習の方針を撤回",
+          "sev": "info",
+          "label": "規制",
+          "body": "7月に導入した、検索履歴を残すなら学習に使うという方針を改め、履歴を保持したままAI学習だけ拒否できる設定を今後数か月で世界展開する。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        }
+      ]
+    }
+  ]
+}
