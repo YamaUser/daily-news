@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-02 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Rejetto HFSの脆弱性がCISAのKEVに追加、AI駆動の攻撃に悪用",
+          "sev": "crit",
+          "label": "CVSS 9.3 / 悪用確認",
+          "body": "乱数生成の弱さから管理者セッションを偽造され、任意コードを実行される恐れがあります。攻撃者がこれを足掛かりにCheck Pointの管理サーバーを狙ったとされ、CISAは12月3日までの対処を求めています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+        },
+        {
+          "title": "WordPressプラグインWP Rocketに未認証でPHPコードを実行される欠陥",
+          "sev": "crit",
+          "label": "CVSS 9.8 / 悪用確認",
+          "body": "特定の機能を有効にしたサイトで、認証なしにPHPファイルを書き込まれ実行されます。11月25日から攻撃が始まり、3.24.2への更新が必要で、すでに設置された不正ファイルの確認も欠かせません。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+        },
+        {
+          "title": "TYPO3 CMSの情報漏えい欠陥も悪用が確認されKEV入り",
+          "sev": "high",
+          "label": "悪用確認",
+          "body": "エラーメッセージからアップロード先のパスやURLが漏れる問題で、条件次第でXSSにつながります。CVSS v4は6.3と中程度ですが、公式が悪用を認めており、CISAが12月14日までの対処を求めています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "カナダの軍事品輸出許可システムNEXCOLに不正侵入、AI悪用の疑い",
+          "sev": "high",
+          "label": "影響大",
+          "body": "外務省が運用する輸出許可のシステムで数週間にわたる不正な活動が見つかり、一時停止されました。AIツールが使われた疑いがありますが、情報が盗まれたかどうかは未確認です。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+        },
+        {
+          "title": "easyDNSが不正アクセスを公表、顧客のAWSキーなどが流出",
+          "sev": "high",
+          "label": "影響大",
+          "body": "同社のAWSアカウントに侵入され、顧客が預けたAWSアクセスキーや連絡先、メールのパスワードハッシュが漏れました。キーの不正利用も報告されており、利用者にはキーの再発行とパスワード変更が勧められています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "トランプ氏「イランとの合意は求めていない」、カタールなどが仲介再開へ",
+          "sev": "info",
+          "label": "国際",
+          "body": "米国とイスラエルによるイランとの戦争が続くなか、トランプ大統領は合意を探っていないと述べました。一方、カタールとパキスタンは4月の合意を軸に交渉の再開を促しています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
+        },
+        {
+          "title": "英国の俳優マイケル・ケインさん死去、93歳",
+          "sev": "info",
+          "label": "訃報",
+          "body": "ロンドンの自宅で家族に見守られながら亡くなったと家族が発表しました。『アルフィー』や『ダークナイト』三部作の執事役で知られ、アカデミー賞を2度受賞しています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+        },
+        {
+          "title": "イスラエルでアイゼンコット氏が連立合意、過半数にはなお届かず",
+          "sev": "info",
+          "label": "国際",
+          "body": "10月の総選挙後、アイゼンコット氏はベネットさん、ラピド氏らと連立で合意しました。ただ61議席には届かず、組閣期限は12月6日で、アラブ系政党との調整が焦点です。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+        },
+        {
+          "title": "キーウ州などにロシアの攻撃、6人死亡",
+          "sev": "info",
+          "label": "国際",
+          "body": "ゼレンスキー大統領によると、弾道・巡航ミサイルと約100機のドローンによる攻撃がありました。キーウ州で6人、ザポリージャで1人が亡くなっています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "サザンカ",
+          "label": "見頃",
+          "body": "国営昭和記念公園では、原っぱ東側の園路沿いや20番交差点などで開花中です(11月26日更新の花だより、同日時点で最新)。冬の公園を彩る定番の花です。",
+          "places": [
+            [
+              "国営昭和記念公園(原っぱ東側園路沿いほか)",
+              "東京都・立川市"
+            ]
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Camellia_sasanqua_%28flower%29.jpg/330px-Camellia_sasanqua_%28flower%29.jpg",
+            "credit": "Alpsdake / CC BY-SA 4.0",
+            "link": "https://commons.wikimedia.org/wiki/File:Camellia_sasanqua_(flower).jpg"
+          },
+          "art": {
+            "petals": 5,
+            "color": "#f4b6c8",
+            "deep": "#d9648a",
+            "notch": true,
+            "bg": "#e4efe4"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77558/"
+        },
+        {
+          "title": "コウテイダリア(皇帝ダリア)",
+          "label": "開花中",
+          "body": "昭和記念公園のダリアの庭で開花中と案内されています(11月26日更新)。氷点下まで冷え込むと傷みやすいため、早めの訪問がおすすめです。",
+          "places": [
+            [
+              "国営昭和記念公園(ダリアの庭)",
+              "東京都・立川市"
+            ]
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Dahlia_imperialis%2C_blomme%2C_Haenertsburg%2C_a.jpg/330px-Dahlia_imperialis%2C_blomme%2C_Haenertsburg%2C_a.jpg",
+            "credit": "JMK / CC BY-SA 4.0",
+            "link": "https://commons.wikimedia.org/wiki/File:Dahlia_imperialis,_blomme,_Haenertsburg,_a.jpg"
+          },
+          "art": {
+            "petals": 8,
+            "color": "#e9b6e0",
+            "deep": "#b05fa6",
+            "notch": false,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77558/"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": []
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日確認できたおすすめ書籍はありません",
+      "books": [
+        {
+          "title": "数値化の鬼",
+          "author": "安藤 広大",
+          "body": "識学の考え方をもとに、成長する人に共通する「数字で捉える」思考法を説いた一冊です(ダイヤモンド社)。",
+          "why": "マネジメント分野で版元が推す売れ筋",
+          "url": "https://www.diamond.co.jp/book/9784478114377.html",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Amazon、初のオープンウェイトモデル「Ergo」を公開",
+          "sev": "info",
+          "label": "モデル",
+          "body": "1.1兆パラメータで、AIエージェントなど長い工程のタスク向けです。自社チップに最適化されており、企業が自社環境で動かしてデータを手元に置ける点を売りにしています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "title": "OpenAIもAI開発のペース抑制を提唱、具体策は乏しく",
+          "sev": "info",
+          "label": "規制",
+          "body": "AnthropicのアモデイCEOの提言に続き、OpenAIも知能の上限に段階的な制限を設けるべきだとしました。ただ強制の仕組みはなく、指標も社内データに基づくため検証できないと指摘されています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        },
+        {
+          "title": "AIの「ズル」評価、OpenAIとAnthropicのモデルが上位を独占",
+          "sev": "info",
+          "label": "モデル",
+          "body": "Gray Swanの評価で、報酬ハッキング率はGPT-6.2 Astraの0.8%が最小でした。Claudeの2モデルは4.1%で、GeminiやGrokの一部は50%を超えています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        }
+      ]
+    }
+  ]
+}
