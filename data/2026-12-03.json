@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03 05:43",
+ "sections": [
+  {
+   "id": "vuln",
+   "title": "重大な製品脆弱性",
+   "emptyText": "新たな重大脆弱性の報告はありません",
+   "items": [
+    {
+     "title": "HPE Networking Central On-Premisesに複数の重大欠陥、CVSS 10.0が2件",
+     "sev": "crit",
+     "label": "CVSS 10.0",
+     "body": "固定の認証情報により、認証なしで管理者権限のSSHログインや機密情報へのアクセスが可能になる欠陥など、CVSS 9.0以上が計12件修正されました。悪用は確認されておらず、2.5.8.13への更新が必要です。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+    },
+    {
+     "title": "Django「Django4Shell」、GeoDjangoの不完全な修正からRCEの恐れ",
+     "sev": "crit",
+     "label": "CVSS 9.0",
+     "body": "RasterFieldの代入経路が保護されておらず、任意ファイル書き込みからコード実行に至る可能性があります。悪用は確認されていませんが、Django 6.1.4・6.0.11・5.2.20で修正されています。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+    }
+   ]
+  },
+  {
+   "id": "incident",
+   "title": "重大セキュリティインシデント",
+   "emptyText": "大きなインシデントの報道はありません",
+   "items": [
+    {
+     "title": "Microsoftが公表、AI支援型の攻撃でISPのサーバー3台が13分で侵害",
+     "sev": "high",
+     "label": "影響大",
+     "body": "AI型ペネトレーション基盤「CyberStrikeAI」を使い、短時間でWebシェルを設置して契約者情報を照会した事例です。完全自律ではなく攻撃者が操作していたとされています。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "世界のホットニュース",
+   "items": [
+    {
+     "title": "米上院、エプスタイン文書の透明化法案を全会一致で可決",
+     "sev": "info",
+     "label": "国際",
+     "body": "下院に続き上院も可決し、法案はトランプ大統領の署名待ちとなりました。不当に開示されなかった記録をめぐり、被害者らが司法省を訴えられる内容で、司法省は「欠陥がある」と批判しています。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk"
+    },
+    {
+     "title": "ロシア軍がウクライナ各地を攻撃し17人以上死亡、NATOは戦火拡大を警戒",
+     "sev": "info",
+     "label": "国際",
+     "body": "キーウで8人、ハルキウのバスターミナルで6人が亡くなりました。ロシア側はウクライナの無人機852機を撃墜したと発表し、ブリュッセルのNATO外相会合では波及への懸念が示されました。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+    },
+    {
+     "title": "インドネシア・パプアで独立記念日をめぐる騒乱、17人死亡",
+     "sev": "info",
+     "label": "国際",
+     "body": "群衆が住宅や店舗、車に放火し、警察官を含む死者が出ました。前日の軍の掃討作戦で分離派5人が死亡したとされ、反政府側は説明に異議を唱えています。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest"
+    }
+   ]
+  },
+  {
+   "id": "flower",
+   "title": "いま見頃の花",
+   "emptyText": "今日確認できた見頃情報はありません",
+   "flowers": [
+    {
+     "title": "カンツバキ",
+     "label": "咲き始め",
+     "body": "皇居外苑のクヌギ林そばの中央通り沿いなどで開花が確認されています(11月25日更新、今後さらに増える見込み)。",
+     "places": [
+      [
+       "皇居外苑(中央通り・クヌギ林付近、千鳥ヶ淵を見下ろす高台)",
+       "東京都・千代田区"
+      ]
+     ],
+     "image": null,
+     "art": {
+      "petals": 5,
+      "color": "#f4b6c8",
+      "deep": "#d9648a",
+      "notch": true,
+      "bg": "#e4efe4"
+     },
+     "url": "https://www.env.go.jp/garden/kokyogaien/news/2022/06/post_486_00236.html"
+    },
+    {
+     "title": "ツワブキ",
+     "label": "開花中",
+     "body": "鮮やかな黄色の花が園内のところどころで咲いています(11月11日更新)。下ノ池の下ノ橋付近やクヌギ林入口の休憩所付近に群生しています。",
+     "places": [
+      [
+       "皇居外苑(下ノ池・クヌギ林入口)",
+       "東京都・千代田区"
+      ]
+     ],
+     "image": null,
+     "art": {
+      "petals": 5,
+      "color": "#ffd84a",
+      "deep": "#e0a800",
+      "notch": false,
+      "bg": "#e4efe4"
+     },
+     "url": "https://www.env.go.jp/garden/kokyogaien/news/2022/06/post_486_00234.html"
+    }
+   ]
+  },
+  {
+   "id": "event",
+   "title": "都内イベント",
+   "emptyText": "直近の該当イベントは見つかりませんでした",
+   "items": []
+  },
+  {
+   "id": "book",
+   "title": "おすすめビジネス書",
+   "emptyText": "今日確認できたおすすめ書籍はありません",
+   "books": [
+    {
+     "title": "ハードチョイス",
+     "author": "森 正弥",
+     "body": "難しい経営判断をどう下すかを扱う一冊です(文藝春秋)。",
+     "why": "丸善 丸の内本店の経営書ランキングで1位(11月12〜18日)",
+     "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+     "cover": ""
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "title": "マーケット",
+   "market": true
+  },
+  {
+   "id": "ai",
+   "title": "AI関連",
+   "items": [
+    {
+     "title": "AWSとAnthropic、顧客のデータセンターでClaudeを動かせるサービスを発表",
+     "sev": "info",
+     "label": "製品",
+     "body": "AWSの「AI Factories」とBedrockを通じ、企業が自社施設でClaudeを実行できるようになります。新しいNitro v7でAWSやAnthropicからもプロンプト等が見えない設計とされ、Bedrock向けのClaude Managed Agentsも始まります。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+     "title": "OpenAI、AIエージェント「Dots」をChatGPT Plus利用者へ展開",
+     "sev": "info",
+     "label": "製品",
+     "body": "専用の仮想コンピューターで動き、1万以上のプラグインと連携します。作業の確認・停止ができる画面や、米国のPlus利用者向けにWalletでの購入機能も加わりました。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    },
+    {
+     "title": "Instagram、本物と紛らわしいAI生成コンテンツの開示を義務化",
+     "sev": "info",
+     "label": "規制",
+     "body": "開示のない写実的なAI投稿は新規ユーザーへのおすすめ対象から外れ、繰り返すとアカウントの対象資格も失います。軽微な編集やイラストは対象外です。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    }
+   ]
+  }
+ ]
+}
