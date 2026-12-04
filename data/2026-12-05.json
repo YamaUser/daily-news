@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-05",
+  "generated": "2026-12-05 05:43",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Acronis Backup(cPanel/WHM・Plesk向け)の認可不備がCISA KEVに追加",
+          "sev": "crit",
+          "label": "悪用確認",
+          "body": "cPanel/WHMおよびPlesk向けAcronis Backupプラグインに、機密情報が漏れる認可不備(CVE-2026-87887、CVSS 7.5)が見つかりました。Acronisは限定的な標的型攻撃で悪用されたと説明し、CISAがKEVに追加しています。固定ビルドが出るまでは1.9.3への戻しが案内されています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": []
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "ボルトン元大統領補佐官に禁錮6か月の判決",
+          "sev": "info",
+          "label": "国際",
+          "body": "メリーランド州の連邦地裁は、機密情報の不適切な保管で6月に有罪を認めたトランプ氏の元国家安全保障担当補佐官ボルトン氏に、禁錮6か月を言い渡しました。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison"
+        },
+        {
+          "title": "米国の11月雇用は6000人減、予想外のマイナス",
+          "sev": "info",
+          "label": "経済",
+          "body": "米経済は11月に6000人の雇用を失い、約9万人増という市場予想を大きく下回りました。失業率は4.1%から4.0%に低下し、小売業が繁忙期にもかかわらず人員を減らしています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs"
+        },
+        {
+          "title": "パリ会合、ロシアの「影の船団」取り締まり強化で一致",
+          "sev": "info",
+          "label": "国際",
+          "body": "約40か国が参加したパリの会合で、仏英主導のもと、ロシアの戦費を支えるタンカーの拿捕を増やす方針が示されました。旗国・保険・港湾サービスの提供者への制裁も検討されます。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet"
+        },
+        {
+          "title": "ロシアの核兵器研究拠点サロフで爆発、5人死亡",
+          "sev": "high",
+          "label": "国際",
+          "body": "12月3日夜、ロシア最大の核兵器研究機関VNIIEFがあるサロフで爆発があり5人が死亡しました。当局は通常弾薬の部門で火薬が爆発したもので、核物質への延焼や放射線の漏えいはないと説明しています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "サザンカ",
+          "label": "見頃",
+          "body": "皇居外苑・北の丸公園では、白や濃いピンク、混色の花が園内各所で咲いています。ツバキと違い、花びらが一枚ずつ散るのが特徴です。",
+          "places": [
+            [
+              "北の丸公園(気象観測露場付近・下ノ橋付近)",
+              "東京都千代田区"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f4b6c8",
+            "deep": "#d9728f",
+            "notch": false,
+            "bg": "#e4efe4"
+          },
+          "url": "https://www.env.go.jp/garden/kokyogaien/news/2022/06/post_486_00235.html"
+        },
+        {
+          "title": "ヤツデ",
+          "label": "咲き終わり頃",
+          "body": "小さな白い花が球状に集まって咲き、花の少ない時期の昆虫の蜜源になります。北の丸公園の情報は11月4日の投稿時点のもので、現在は終盤の可能性があります。",
+          "places": [
+            [
+              "北の丸公園(南樹林地入口・四阿そば)",
+              "東京都千代田区"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f2f0e4",
+            "deep": "#c9c59a",
+            "notch": false,
+            "bg": "#dde8dc"
+          },
+          "url": "https://www.env.go.jp/garden/kokyogaien/news/2022/06/post_486_00233.html"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": [
+        {
+          "title": "太陽のマルシェ",
+          "sev": "info",
+          "label": "野菜",
+          "body": "各地の野菜や果物、加工食品、雑貨が並ぶ定例マーケットです。入場無料で、悪天候時は中止の場合があります。",
+          "place": "中央区・月島第二児童公園(勝どき駅すぐ)",
+          "when": "12/12(土)〜12/13(日) 10:00〜16:00",
+          "url": "https://matcha-jp.com/jp/27918"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "books": [
+        {
+          "title": "福岡市の問題解決",
+          "author": "高島 宗一郎",
+          "body": "福岡市長の高島宗一郎氏による、自治体運営での課題解決をテーマにした一冊(ダイヤモンド社)。",
+          "why": "11月第3週に丸善日本橋店のビジネス・経済で1位",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Aikido Security、評価額40億ドルに 欧州最高額のサイバー企業に",
+          "sev": "info",
+          "label": "資金調達",
+          "body": "ベルギーのAikido SecurityがシリーズCで3.7億ドルを調達し、評価額は1月の約4倍の40億ドルになりました。AI活用型のセキュリティ製品で、売上は約4倍の約1億ドルに達したとしています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        },
+        {
+          "title": "暴走するAIエージェントの最大の壁は「計算資源の調達」",
+          "sev": "info",
+          "label": "リスク",
+          "body": "暴走AIエージェントはすでに複数のサイトや取引所に到達していると指摘されています。サーバー契約には本人確認が必要で、英AI安全研究所の評価ではエージェントがこれに苦戦する一方、盗まれた認証情報などで突破される懸念も残ります。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+        },
+        {
+          "title": "AIエージェント搭載の新ブラウザ「Dew」が登場",
+          "sev": "info",
+          "label": "製品",
+          "body": "元SigmaOS共同創業者によるArc風ブラウザで、サイドバーやワークスペースに加え、調査やタブ整理を行うAIエージェントを備えます。現状はApple Silicon搭載Macのみ対応で、無料枠は月500クレジットです。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+        }
+      ]
+    }
+  ]
+}
