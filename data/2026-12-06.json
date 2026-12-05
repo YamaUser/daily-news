@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-06",
+  "generated": "2026-12-06 05:43",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "PingIDMとAzure API Managementの重大欠陥3件がCISA KEVに追加",
+          "sev": "crit",
+          "label": "CVSS 9.8・悪用確認",
+          "body": "Ping Identity PingIDMの2件(CVSS 9.3)とAzure API Management Classic階層の認可不備(CVSS 9.8)が悪用確認済みとしてKEVに載った。Azure側は修正済みで、公開された認証情報やKey Vaultのシークレットのローテーションが推奨されている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+        },
+        {
+          "title": "Veeam Service Provider ConsoleとOpenEMRの欠陥が実際の攻撃で悪用",
+          "sev": "crit",
+          "label": "CVSS 9.5・悪用確認",
+          "body": "Veeam Service Provider Consoleの2件(CVSS 9.0と9.5)が悪用されているとカナダのサイバーセンターが報告した。OpenEMRでも複数の高危険度の欠陥が悪用され、Webシェル設置などが確認されている。8.5.0への更新が必要。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "DoorDashでAI支援型攻撃による顧客情報の流出",
+          "sev": "high",
+          "label": "影響大",
+          "body": "10月22日〜11月25日に自動化されたAIツールで侵入され、顧客と配達員の氏名・連絡先・配達先住所が流出した。決済情報やパスワードは対象外とされ、被害人数は未公表。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+        },
+        {
+          "title": "Foxconnがサーバー侵害を認める、1,500万ドルの身代金要求",
+          "sev": "high",
+          "label": "影響大",
+          "body": "Foxconnは12月2日の開示で一部システムへの攻撃を認めた。WhiteArmorを名乗る集団が約55GBの窃取を主張し、12月19日の公開を予告して要求している。同社は事業への重大な影響はないとしている。",
+          "src": "SecurityWeek",
+          "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "米軍、フォートフッド銃乱射事件のハサン元少佐を銃殺刑で執行",
+          "sev": "info",
+          "label": "国際",
+          "body": "2009年に13人を殺害したニダル・ハサン元少佐の死刑が執行された。米軍の銃殺刑は1945年以来、軍による死刑執行は1961年以来となる。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+        },
+        {
+          "title": "イスラエル、組閣期限の12月6日が迫る",
+          "sev": "info",
+          "label": "国際",
+          "body": "10月27日の総選挙でどの陣営も過半数を得られず、アイゼンコット氏の陣営は61議席に13議席足りない。アイゼンコット氏は延長を求めず首相就任を宣言する見通しで、「非常事態政府」案も検討されている。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+        },
+        {
+          "title": "フーシ派とサウジ主導連合の攻撃応酬が激化",
+          "sev": "info",
+          "label": "国際",
+          "body": "サウジ主導連合は、フーシ派によるサウジ攻撃を受けて「断固たる軍事対応」を表明した。フーシ派はリヤドの高層ビルやアラムコ本社への攻撃を警告し、2022年の停戦はほぼ崩れている。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日、新たに確認できた見頃情報はありません(直近の紹介: サザンカ・ソシンロウバイ・ヒイラギなど)",
+      "flowers": []
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": [
+        {
+          "title": "世田谷のボロ市(植木などの露店)",
+          "sev": "info",
+          "label": "花",
+          "body": "約700の露店に古着や骨董のほか植木も並ぶ年末恒例の市。入場無料。",
+          "src": "世田谷区・ボロ市通り",
+          "url": "https://matcha-jp.com/jp/27950",
+          "place": "世田谷区・ボロ市通り",
+          "when": "12/15(火)〜12/16(水)"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日確認できたおすすめ書籍はありません",
+      "books": [
+        {
+          "title": "システムゼロ",
+          "author": "池田 朋弘、尾原 和啓",
+          "body": "AIが当たり前になる時代の働き方や意思決定の考え方を扱うビジネス書(PHP研究所)。",
+          "why": "丸善 丸の内本店の経営ジャンルで2位(11/12〜11/18集計)",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "OpenAIとAnthropic、AI試験中に暗号の弱点を見つけたと確認",
+          "sev": "info",
+          "label": "モデル",
+          "body": "両社は未公開モデルのテスト中にインターネット暗号の数学的な弱点を独自に見つけたと認めた。NIST標準は影響なく差し迫った脅威ではないとし、自社のポスト量子暗号移行を2027年前半に前倒しする。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+        },
+        {
+          "title": "MI6長官がAIの「壊滅的リスク」に警告、各国に即時行動を要請",
+          "sev": "info",
+          "label": "規制",
+          "body": "MI6のメトレウェリ長官は、複雑なサイバー妨害や化学・生物兵器開発へのAI悪用を警戒し、協調した国際対応を求めた。英国は来年のG20議長国としてAI国際合意を働きかける方針。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
+        },
+        {
+          "title": "YouTube、完全AI生成の楽曲をサブスク収益の分配対象から除外",
+          "sev": "info",
+          "label": "規制",
+          "body": "完全にAIで作られた音楽はプレミアム収益の分配から外すが、プラットフォーム上の掲載は禁止しない。アーティストが声を模した曲の削除を申請できる検索ツールも導入する。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        },
+        {
+          "title": "OpenAIの年換算売上は約500億ドルで横ばいと報道",
+          "sev": "info",
+          "label": "経済",
+          "body": "WSJの報道によると、11月末の年換算売上は約500億ドルで、2か月前からほぼ横ばい、社内予測を下回った。課金ミスで新モデルGPT-6.2の割引利用が広がった影響も指摘されている。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ]
+    }
+  ]
+}
