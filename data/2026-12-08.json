@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08 05:42",
+ "sections": [
+  {
+   "id": "vuln",
+   "title": "重大な製品脆弱性",
+   "emptyText": "新たな重大脆弱性の報告はありません",
+   "items": [
+    {
+     "title": "Exchange Server のOWAに未修正のゼロデイ(CVE-2026-145693)、悪用を確認",
+     "sev": "crit",
+     "label": "CVSS 9.3・悪用確認",
+     "body": "オンプレミス版 Exchange Server Subscription Edition の Outlook Web Access に存在するXSSの脆弱性で、細工したメールを開くだけで攻撃者のスクリプトが実行されます。恒久パッチは未提供で、当面は緩和策(EEMS/EOMT)の適用が必要です。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    },
+    {
+     "title": "TeamViewer に CVSS 10.0 のリモートコード実行の脆弱性(CVE-2026-125690)",
+     "sev": "crit",
+     "label": "CVSS 10.0",
+     "body": "TeamViewer Remote・Tensor・ONE に、ネットワーク経由でコード実行が可能になる一連の欠陥が見つかり、修正版が公開されました。悪用の証拠は確認されていないものの、早急な更新が呼びかけられています。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    }
+   ]
+  },
+  {
+   "id": "incident",
+   "title": "重大セキュリティインシデント",
+   "emptyText": "大きなインシデントの報道はありません",
+   "items": [
+    {
+     "title": "AI支援の攻撃者がApereo CASを侵害、約9,000件のMFAシークレットを窃取",
+     "sev": "high",
+     "label": "影響大",
+     "body": "CrowdStrikeによると、人が指示するLLMエージェントを使った攻撃者が10月に米物流企業や保険会社など3組織のシングルサインオン基盤を侵害しました。TOTPシードやSAML署名鍵なども盗まれ、ランサムウェアの前段階の活動に似ているとされます。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "世界のホットニュース",
+   "items": [
+    {
+     "title": "テスラとスペースXが合併協議を打ち切り",
+     "sev": "info",
+     "label": "経済",
+     "body": "企業価値をめぐる意見の相違で協議が決裂し、月曜の取引開始時にテスラ株は12%、スペースX株は3.8%下落しました。合併が実現すれば合計3.4兆ドル規模の史上最大の案件でしたが、テキサスでの共同半導体工場など提携拡大は続きます。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
+    },
+    {
+     "title": "イスラエル、野党のアイゼンコット氏が新政権を組閣",
+     "sev": "info",
+     "label": "国際",
+     "body": "アイゼンコット氏が46議席の支持を得て緊急政権を発足させ、過半数の61議席には届かないものの、数日内にクネセト(国会)の信任投票が行われる見通しです。可決されればネタニヤフ政権は終わることになります。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+    },
+    {
+     "title": "ゼレンスキー氏、ロシアが欧州の金融システムへの攻撃を強めると警告",
+     "sev": "info",
+     "label": "国際",
+     "body": "ロンドンで英国のバーナム首相と会談したゼレンスキー大統領は、ロシアがロンドンなど欧州の金融拠点へのハイブリッド攻撃を強めると述べました。英国は来月、長距離巡航ミサイルの大型支援を送る方針です。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems"
+    }
+   ]
+  },
+  {
+   "id": "flower",
+   "title": "いま見頃の花",
+   "emptyText": "今日確認できた見頃情報はありません",
+   "flowers": [
+    {
+     "title": "サザンカ",
+     "label": "見頃",
+     "body": "国営昭和記念公園では12月3日時点でサザンカが「見頃」とされています。原っぱ東側の園路沿いや日本庭園など園内各所で見られます。",
+     "places": [
+      [
+       "国営昭和記念公園",
+       "東京都立川市・昭島市"
+      ]
+     ],
+     "image": null,
+     "art": {
+      "petals": 5,
+      "color": "#f4b6c8",
+      "deep": "#d9728f",
+      "notch": false,
+      "bg": "#e4efe6"
+     },
+     "url": "https://www.showakinen-koen.jp/hanadayori/77894/"
+    },
+    {
+     "title": "ソシンロウバイ",
+     "label": "咲き始め",
+     "body": "同公園では12月3日時点でソシンロウバイが「開花始め」と案内されています。甘い香りの黄色い花が、これから見頃に向かいます。",
+     "places": [
+      [
+       "国営昭和記念公園",
+       "東京都立川市・昭島市"
+      ]
+     ],
+     "image": null,
+     "art": {
+      "petals": 8,
+      "color": "#f6e27a",
+      "deep": "#d9b53c",
+      "notch": false,
+      "bg": "#eef2f6"
+     },
+     "url": "https://www.showakinen-koen.jp/hanadayori/77894/"
+    }
+   ]
+  },
+  {
+   "id": "event",
+   "title": "都内イベント",
+   "emptyText": "直近の該当イベントは見つかりませんでした",
+   "items": [
+    {
+     "title": "浅草・梅酒大発見!",
+     "sev": "info",
+     "label": "梅酒",
+     "body": "全国47都道府県の梅酒約100種類を飲み比べられ、ノンアルコール梅酒や梅ジュースも用意されています。12月8日・15日・22日は休みです。",
+     "place": "台東区・浅草「梅と星」2階",
+     "when": "12/2(水)〜1/24(日)",
+     "url": "https://www.enjoytokyo.jp/event/2094781/"
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "title": "おすすめビジネス書",
+   "books": [
+    {
+     "title": "ハードチョイス",
+     "author": "森正弥",
+     "body": "文藝春秋刊。日経BOOKプラスの書店別ランキング(2026年11月第3週)で、丸善 丸の内本店のビジネス(経営)1位でした。",
+     "why": "直近の書店ランキングで1位",
+     "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+     "cover": ""
+    },
+    {
+     "title": "システムゼロ",
+     "author": "池田朋弘・尾原和啓",
+     "body": "PHP研究所刊。同ランキングの丸善 丸の内本店ビジネス(経営)で2位となり、その後の週も上位に入っています。",
+     "why": "複数週で上位に入る話題作",
+     "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+     "cover": ""
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "title": "マーケット",
+   "market": true
+  },
+  {
+   "id": "ai",
+   "title": "AI関連",
+   "items": [
+    {
+     "title": "OpenAIとAnthropic、AI試験で見つけた暗号の弱点は「差し迫った脅威ではない」",
+     "sev": "info",
+     "label": "規制",
+     "body": "両社は未公開モデルの試験で広く使われる暗号の数学的な弱点を見つけたと公表しつつ、以前から存在するもので当面の危険はないと説明しました。NSAなども既存の暗号への差し迫った脅威はないとしつつ、耐量子暗号への移行を促しています。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "title": "YouTube、「完全AI」の楽曲をサブスク収益の分配対象から除外",
+     "sev": "info",
+     "label": "製品",
+     "body": "AI生成の音楽自体は削除しませんが、完全にAIによる楽曲はサブスクリプション収益の分配から外します。AIによる声の模倣を検出して削除を依頼できるツールも導入します。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+     "title": "OpenAIの年換算売上は約500億ドルで横ばいと報道",
+     "sev": "info",
+     "label": "業界",
+     "body": "11月末時点で約500億ドルと、2か月前からほぼ変わらず四半期の見通しにも届かなかったと伝えられています。資金調達は当初の300億ドルから約200億ドルに縮小したとされます。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    }
+   ]
+  }
+ ]
+}
