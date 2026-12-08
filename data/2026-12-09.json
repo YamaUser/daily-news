@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-09 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "CISA、Exchange ServerのOWA脆弱性(CVE-2026-145693)をKEVに追加",
+          "sev": "crit",
+          "label": "悪用確認 / CVSS 9.3",
+          "body": "Outlook on the Webのスクリプト注入の欠陥で、CISAが悪用確認済みとして連邦機関に12月10日までの緩和策適用を求めました。Microsoftの緊急緩和策は恒久修正ではなく、IEモードのOWAセッションは保護されません。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "HashiCorp、CI攻撃を受けTerraformとVaultの自動アップグレード停止を呼びかけ",
+          "sev": "high",
+          "label": "影響大",
+          "body": "自動化アカウント2件が悪用され、認証情報を盗むコードを含むブランチが12のGitHubリポジトリに投入されました。ビルドや署名系の認証情報が漏れた可能性があるものの、公開済みリリースの改ざんは確認されていないとのことです。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+        },
+        {
+          "title": "クラウド基盤のLatitude.sh、侵害を受けVMを停止",
+          "sev": "high",
+          "label": "影響大",
+          "body": "12月7日に顧客のVMアクセスと管理サービスを止め、利用者にrootパスワードと機密情報の更新を求めました。原因と範囲は調査中で、親会社Megaportの株価は一時15.6%下落しました。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+        },
+        {
+          "title": "Fortra、AI駆動の攻撃を受けCobalt Strikeの全ライセンスキーを失効",
+          "sev": "high",
+          "label": "影響大",
+          "body": "Fortraは顧客情報やダウンロードパッケージへの影響はないとしつつ、現行キーを失効させ4.13.1と新ライセンスを週内に配布する方針です。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "米財務省が対イラン制裁を追加、ホルムズ海峡でタンカー2隻が炎上",
+          "sev": "info",
+          "label": "国際",
+          "body": "制裁は英国やモルドバ、香港の個人・船舶・団体など数十件が対象です。革命防衛隊は、タンカーが機雷に触れて爆発・火災を起こしたと発表しました。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+        },
+        {
+          "title": "NASAのローマン宇宙望遠鏡が初の画像を公開",
+          "sev": "info",
+          "label": "科学",
+          "body": "天の川の中心部から遠方銀河までを写した画像が公開されました。望遠鏡は第2ラグランジュ点に到達済みで、来月に本格運用を始める見通しです。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+        },
+        {
+          "title": "英国、16歳未満のSNS禁止を2027年5月26日から施行",
+          "sev": "info",
+          "label": "規制",
+          "body": "自動再生や推薦アルゴリズムなどを備えるプラットフォームが対象で、違反すると最大1,800万ポンドか世界売上の10%の罰金です。Ofcomが対象サービスを5月7日までに公表します。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+        },
+        {
+          "title": "オカシオコルテス下院議員、2028年のNY州上院選に出馬表明",
+          "sev": "info",
+          "label": "米国",
+          "body": "引退を表明したシューマー氏の後継を狙う動きです。大統領選への含みを残す低リスクな選択との見方が出ています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "サザンカ",
+          "label": "見頃",
+          "body": "国営昭和記念公園では12月3日時点でサザンカが「見頃」とされています。原っぱ東側の園路沿いや日本庭園など園内各所で見られます。",
+          "places": [
+            [
+              "国営昭和記念公園",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f4b6c8",
+            "deep": "#d9728f",
+            "notch": false,
+            "bg": "#e4efe6"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77894/"
+        },
+        {
+          "title": "ソシンロウバイ",
+          "label": "咲き始め",
+          "body": "同公園では12月3日時点でソシンロウバイが「開花始め」と案内されています。甘い香りの黄色い花が、これから見頃に向かいます。",
+          "places": [
+            [
+              "国営昭和記念公園",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 8,
+            "color": "#f6e27a",
+            "deep": "#d9b53c",
+            "notch": false,
+            "bg": "#eef2f6"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77894/"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": [
+        {
+          "title": "浅草・梅酒大発見!",
+          "sev": "info",
+          "label": "梅酒",
+          "body": "全国47都道府県の梅酒約100種類を飲み比べられ、ノンアルコール梅酒や梅ジュースも用意されています。12月8日・15日・22日は休みです。",
+          "place": "台東区・浅草「梅と星」2階",
+          "when": "12/2(水)〜1/24(日)",
+          "url": "https://www.enjoytokyo.jp/event/2094781/"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日確認できたおすすめ書籍はありません",
+      "books": [
+        {
+          "title": "パランティア",
+          "author": "マイケル・スタインバーガー",
+          "body": "NewsPicksパブリッシング刊。日経BOOKプラスの書店別ランキング(2026年11月第3週)で、丸善 丸の内本店のビジネス(経営)6位に入りました。",
+          "why": "AI・データ活用を知る話題の一冊",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+          "cover": ""
+        },
+        {
+          "title": "成長論",
+          "author": "藤田晋",
+          "body": "実業之日本社刊。同ランキングの丸善 丸の内本店ビジネス(経営)で10位でした。",
+          "why": "マネジメント関連の売れ筋",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Google、画像モデル「Nano Banana 3」を公開",
+          "sev": "info",
+          "label": "モデル",
+          "body": "画像をレイヤーに分けて編集でき、透過背景やSVG出力、複数ターンの編集履歴の保持に対応します。Geminiアプリや検索から使え、出力にはSynthIDの透かしが付きます。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        },
+        {
+          "title": "Anthropic、Claudeでの広く使われる暗号の脆弱性研究を全面禁止",
+          "sev": "info",
+          "label": "規制",
+          "body": "サイバー検証プログラムの利用者を含む全員が対象で、標準アルゴリズムやポスト量子暗号、通信プロトコルの攻撃手法探索が禁じられます。正当な数学研究も妨げうると同社は認めています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "title": "NYタイムズ、Grokの学習に記事を無断使用としてSpaceXAIを提訴",
+          "sev": "info",
+          "label": "訴訟",
+          "body": "OpenAIやMicrosoft、Perplexityに続く同紙の著作権訴訟です。SpaceXAIは公には応じていません。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+        },
+        {
+          "title": "米司法省、Nvidia製AIチップの中国への転用で起訴状を公開",
+          "sev": "high",
+          "label": "規制",
+          "body": "Megaspeedを通じた輸出規制回避の疑いで、中国の電子機器会社幹部らが起訴されました。一部の被告は3月に起訴済みで、2人は未逮捕です。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
+        }
+      ]
+    }
+  ]
+}
