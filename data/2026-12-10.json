@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-10",
+  "generated": "2026-12-10 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "ASP.NETに認証不要のRCE「NemesIIS」、公開直後から悪用の試み",
+          "sev": "crit",
+          "label": "CVSS 9.8",
+          "body": "クラシックASP.NET(IIS上)に、1回のHTTPリクエストで任意コードを実行できる脆弱性(CVE-2026-142748)が見つかり、12月の月例更新で修正された。PoCが公開され、公開直後から悪用の試みも観測されたと報じられており、.NET Framework搭載サーバーは早期の更新が必要。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+        },
+        {
+          "title": "Ivanti ITSM・SAP・WatchGuardが認証不要のCVSS 10.0の脆弱性を修正",
+          "sev": "crit",
+          "label": "CVSS 10.0",
+          "body": "Ivanti ITSMの危険なデシリアライズ(CVE-2026-126124)、SAP Commerce Cloud(CVE-2026-120171)、SAP BTP Kyma Runtime(CVE-2026-120164)など、ログイン不要で悪用できるCVSS 10.0の欠陥が公表された。Ivanti側は現時点で悪用の証拠はないとしている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "WordPressプラグイン8種の通知フィードが汚染され、隠し管理者アカウントを作成",
+          "sev": "high",
+          "label": "サプライチェーン",
+          "body": "ExtendThemes系のKubio等8プラグインで、攻撃者が通知フィードを改ざんし、管理画面を開いた管理者のブラウザでスクリプトを実行させて不正な管理者アカウントを作る攻撃が確認された。WordPress側は一部プラグインのダウンロードを一時停止した。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "米FRB、年内最後の会合で0.25%利上げ",
+          "sev": "info",
+          "label": "経済",
+          "body": "FRBは政策金利を0.25ポイント引き上げ4〜4.25%とした。9月に続く今年2度目の利上げで、全12人が賛成。一方で11月の雇用は6,000人減と労働市場には減速も見える。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+        },
+        {
+          "title": "インド南部でニパウイルス流行、少なくとも5人死亡",
+          "sev": "high",
+          "label": "国際",
+          "body": "テランガナ州ジャグティアルとカリムナガルで少なくとも5人が死亡し、692人が隔離された。先月の集まりで飲まれたヤシ酒がコウモリに汚染された可能性が指摘されている。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+        },
+        {
+          "title": "フーシ派のミサイルがリヤドのキングダム・タワーに着弾、13人負傷",
+          "sev": "high",
+          "label": "国際",
+          "body": "フーシ派は事前にタワーを「正当な標的」として退避を呼びかけたうえで攻撃した。サウジ側は弾道ミサイル2発を迎撃したと発表し、リヤドへの攻撃はここ数週間繰り返されている。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "スノードロップ",
+          "label": "開花始め",
+          "body": "国営昭和記念公園の花木園園路沿いで、12月9日付で開花始めと紹介されている。",
+          "places": [
+            [
+              "国営昭和記念公園(花木園園路沿い)",
+              "東京都立川市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 3,
+            "color": "#ffffff",
+            "deep": "#9bc8a0",
+            "notch": false,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://www.showakinen-koen.jp/"
+        },
+        {
+          "title": "ソシンロウバイ",
+          "label": "咲き始め",
+          "body": "12月3日時点の花だよりでは、BBQガーデン残堀川沿いで開花し始めだが、まだほとんどがつぼみ。",
+          "places": [
+            [
+              "国営昭和記念公園(BBQガーデン残堀川沿い)",
+              "東京都立川市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 9,
+            "color": "#f6e27a",
+            "deep": "#d9b53c",
+            "notch": false,
+            "bg": "#eef2e0"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77894/"
+        },
+        {
+          "title": "サザンカ",
+          "label": "見頃",
+          "body": "12月3日時点で見頃。園内各所で楽しめる。",
+          "places": [
+            [
+              "国営昭和記念公園(原っぱ東側園路沿い・日本庭園ほか)",
+              "東京都立川市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f4b6c8",
+            "deep": "#d9738f",
+            "notch": false,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/77894/"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": [
+        {
+          "title": "太陽のマルシェ(勝どき)",
+          "sev": "info",
+          "label": "野菜",
+          "body": "各地の果物・野菜、加工食品、ハンドメイド雑貨が並ぶ屋外マルシェ。入場無料、荒天時は中止の場合あり。",
+          "place": "中央区・月島第二児童公園",
+          "when": "12/12(土)〜12/13(日) 10:00〜16:00",
+          "url": "https://matcha-jp.com/jp/27918"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日確認できたおすすめ書籍はありません",
+      "books": [
+        {
+          "title": "ハードチョイス AI時代を生き抜く経営者・リーダーのための59の問い",
+          "author": "森 正弥",
+          "body": "AIは答えを出せても選ぶのは人間、という立場から、自社の強みの守り方、中間管理職の役割、AIの誤判断による損害の防止など59の問いをQ&A形式で扱う。",
+          "why": "丸善丸の内本店のビジネス(経営)部門で11月第3週1位",
+          "url": "https://books.bunshun.jp/ud/book/num/9784163921723",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Google、Workspace向けAIサブエージェント「Gemini minis」を発表",
+          "sev": "info",
+          "label": "製品",
+          "body": "ユーザーが任せたい作業を指示できる小型のサブエージェントで、それぞれ専用のメールアドレスとDriveを持ち同僚のように協働できる。Geminiエージェントも外部アプリ連携やモデルの自動選択に対応した。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+        },
+        {
+          "title": "MetaのAIエージェント「Muse」がMessengerに対応",
+          "sev": "info",
+          "label": "製品",
+          "body": "Instagram、WhatsAppに続きMessengerとFacebookでも利用可能になり、利用者は1,000万人超。最も使われるのはショッピングで、計算コストを1年で10倍以上改善する目標という。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+        },
+        {
+          "title": "Claudeに同僚の作ったアーティファクトを探せる「Explore」ページ",
+          "sev": "info",
+          "label": "製品",
+          "body": "企業ごとのコレクションで同僚の作品を見つけて再利用でき、重複作業の削減が狙い。ベータ版でWebとデスクトップ向けに提供され、EU・英国は対象外。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+        },
+        {
+          "title": "AI支出の「ジェボンズのパラドックス」に陰り、RampとCitadelが分析",
+          "sev": "info",
+          "label": "市場",
+          "body": "トークン消費は89%増えたのに支出は7月下旬から横ばいで、平均単価は47%低下した。企業の約70%が複数プロバイダーを使うなど、需要は続くが収益化の余地は不透明だと指摘している。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+        }
+      ]
+    }
+  ]
+}
