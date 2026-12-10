@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11 05:43",
+ "sections": [
+  {
+   "id": "vuln",
+   "title": "重大な製品脆弱性",
+   "emptyText": "新たな重大脆弱性の報告はありません",
+   "items": [
+    {
+     "title": "FortiManager・FortiAnalyzerに認証不要のコード実行の脆弱性、悪用確認でKEV追加",
+     "sev": "crit",
+     "label": "CVSS 9.6 / 悪用確認",
+     "body": "CVE-2026-147577は不適切な認証が原因で、細工したHTTP(S)リクエストにより認証なしでコードを実行される恐れがある。実際に悪用されておりCISAがKEVに追加済みで、8.0.3または7.6.9以降への更新が必要。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+    }
+   ]
+  },
+  {
+   "id": "incident",
+   "title": "重大セキュリティインシデント",
+   "emptyText": "大きなインシデントの報道はありません",
+   "items": []
+  },
+  {
+   "id": "world",
+   "title": "世界のホットニュース",
+   "items": [
+    {
+     "title": "イスラエル国会、アイゼンコット氏の少数与党政権を信任",
+     "sev": "info",
+     "label": "国際",
+     "body": "元軍参謀総長のガディ・アイゼンコット氏が58対50、棄権12の信任投票を通過した。ネタニヤフ首相の退陣への道が開かれた。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government"
+    },
+    {
+     "title": "11月の世界平均気温、観測史上初めて産業革命前比2度超え",
+     "sev": "info",
+     "label": "環境",
+     "body": "EUのコペルニクス気候変動サービスによると、2026年11月は初めて2度を超えた。史上最強とされるエルニーニョが背景にあり、今年は2024年並みかそれ以上の高温になる確率が7割超とされる。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+    },
+    {
+     "title": "WHO、コンゴ民主共和国のエボラ流行で6か月の人道停戦を要請",
+     "sev": "high",
+     "label": "国際",
+     "body": "テドロス事務局長が国連安保理に訴えた。確認症例は1万2700件超、死者は6300人超で、医療施設への攻撃も119件確認されている。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
+    },
+    {
+     "title": "北朝鮮、2日連続で短距離弾道ミサイルを発射",
+     "sev": "info",
+     "label": "国際",
+     "body": "韓国軍によると東海に向け複数発を発射した。G20首脳会議を前にした外交的なシグナルとの見方が出ている。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+    }
+   ]
+  },
+  {
+   "id": "flower",
+   "title": "いま見頃の花",
+   "emptyText": "今日確認できた見頃情報はありません",
+   "flowers": [
+    {
+     "title": "ツバキ",
+     "label": "見頃(予想)",
+     "body": "埼玉県花と緑の振興センターの12月の見ごろ予想では、上旬から『雪月花』『白侘助』など多くの品種が、中旬以降も次々に咲く見込み。現在の開花状況は電話で確認できる。",
+     "places": [
+      [
+       "埼玉県花と緑の振興センター",
+       "埼玉県・川口市安行"
+      ]
+     ],
+     "image": null,
+     "art": {
+      "petals": 5,
+      "color": "#e8566f",
+      "deep": "#b83252",
+      "notch": false,
+      "bg": "#e6efe2"
+     },
+     "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/december-2026.html"
+    },
+    {
+     "title": "ネリネ",
+     "label": "見頃(予想)",
+     "body": "同じ12月上旬の見ごろ予想に挙がる球根花。冬のパンジーの花壇も12月を通して楽しめる予想になっている。",
+     "places": [
+      [
+       "埼玉県花と緑の振興センター",
+       "埼玉県・川口市安行"
+      ]
+     ],
+     "image": null,
+     "art": {
+      "petals": 6,
+      "color": "#f4a6c0",
+      "deep": "#d9648f",
+      "notch": false,
+      "bg": "#e6efe2"
+     },
+     "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/december-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "event",
+   "title": "都内イベント",
+   "emptyText": "直近の該当イベントは見つかりませんでした",
+   "items": []
+  },
+  {
+   "id": "book",
+   "title": "おすすめビジネス書",
+   "books": [
+    {
+     "title": "AIエージェント組織実装の最適解",
+     "author": "園田 亜斗夢/川俣 彰広",
+     "body": "AIエージェントを組織に実装する方法を扱うクロスメディア・パブリッシングの経営書。",
+     "why": "丸善 丸の内本店の経営書で11/19〜11/25の週間1位",
+     "url": "https://bookplus.nikkei.com/atcl/column/060800081/120100233/",
+     "cover": ""
+    },
+    {
+     "title": "システムゼロ",
+     "author": "池田 朋弘/尾原 和啓",
+     "body": "PHP研究所刊の経営書。",
+     "why": "同店の同じ週で2位",
+     "url": "https://bookplus.nikkei.com/atcl/column/060800081/120100233/",
+     "cover": ""
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "title": "マーケット",
+   "market": true
+  },
+  {
+   "id": "ai",
+   "title": "AI関連",
+   "items": [
+    {
+     "title": "Gemini in Chrome、保存したスキルを自動で適用",
+     "sev": "info",
+     "label": "製品",
+     "body": "ページや作業内容に合うスキル(再利用できる指示セット)を自動で使えるようになった。スキルごとにオン/オフでき、参考ファイルも添付できる。デスクトップ版Chromeで順次提供。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+     "title": "Nscale、Anthropic向けデータセンターの建設を一時停止",
+     "sev": "info",
+     "label": "業界",
+     "body": "ウェストバージニア州の大規模計算拠点で資金調達が難航し、停止は2027年に及ぶ見通し。Nvidiaが資金面の後ろ盾から距離を置く動きが背景にある。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+     "title": "Nvidia、10-Qでリスク要因を3件から11件に拡大",
+     "sev": "info",
+     "label": "業界",
+     "body": "内部統制は「信頼すべきでない」と記し、輸出規制違反の罰金の可能性やH200在庫の評価損も開示した。Hugging Face買収にも新たな警告を付けた。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    }
+   ]
+  }
+ ]
+}
