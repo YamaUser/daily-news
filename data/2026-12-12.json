@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-12",
+  "generated": "2026-12-12 05:43",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Vite開発サーバーの重大な脆弱性、Havocマルウェア配布に悪用",
+          "sev": "crit",
+          "label": "CVSS 9.1・悪用確認",
+          "body": "Vite の脆弱性 CVE-2026-140097 により、細工した HTTP リクエストで任意ファイル読み取りやコード実行が可能になる。Unit 42 によると、すでに攻撃者が悪用して Havoc の C2 インプラントを展開している。修正は11月に公開済みなので、最新版への更新が必要。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        },
+        {
+          "title": "Citrix NetScalerの重大な脆弱性6件を修正、認証バイパスやRCEの恐れ",
+          "sev": "crit",
+          "label": "CVSS 9.3〜9.4",
+          "body": "NetScaler ADC・Gateway・SVM・Console で、認証バイパス(CVE-2026-141110、CVSS 9.4)やメモリ破壊によるリモートコード実行の可能性がある脆弱性が修正された。Citrix は現時点で悪用を把握していないとしているが、同製品は狙われやすく、14.1-73.64 / 13.1-64.43 以降への更新が推奨される。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        },
+        {
+          "title": "Microsoft、悪用中のIIS RCE(CVE-2026-105519)に緊急パッチ",
+          "sev": "crit",
+          "label": "悪用確認・KEV追加",
+          "body": "ASP.NET フォーム認証と設定ベースのアクセス制限を使う IIS で、パス解決の不備から認証なしで攻撃される脆弱性(CVSS 8.1)。実際の悪用が確認され CISA KEV にも追加された。更新後は ASP.NET の machineKey の漏えいを確認し、必要なら再生成するよう Microsoft が促している。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "GitHub、5月のサプライチェーン攻撃で内部リポジトリ約4,300件の流出を確認",
+          "sev": "high",
+          "label": "影響大",
+          "body": "GitHub は5月の攻撃の調査を終え、顧客が提供した運用・管理情報や連絡先を含む内部リポジトリ約4,300件がコピーされていたと公表した。顧客自身のリポジトリは影響を受けていないという。GHES の更新パッケージ署名鍵も含まれたが、5月に交換済みで悪用は確認されていない。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+        },
+        {
+          "title": "中国系グループ、SharePointゼロデイをパッチ2か月前から悪用",
+          "sev": "high",
+          "label": "影響大",
+          "body": "「Plume Castle」と呼ばれる中国系とみられる攻撃グループが、SharePoint の脆弱性 CVE-2026-56164 をパッチ公開の約2か月前から悪用していた。別途、再起動やファームウェア更新後も残る NetScaler 向けブートキット「FLASHHILL」も報告されている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "ホルムズ海峡で石油タンカー2隻が爆発、革命防衛隊が機雷接触と主張",
+          "sev": "high",
+          "label": "国際",
+          "body": "イランの革命防衛隊海軍は、ホルムズ海峡で2隻のタンカーが機雷に触れて爆発・炎上したと発表した。イランでは燃料不足のため、複数の州で12月21日まで学校や大学が休校となり、土曜日は臨時の休日になる。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+        },
+        {
+          "title": "米議会、イラン戦争への資金制限なしのつなぎ予算へ",
+          "sev": "info",
+          "label": "国際",
+          "body": "上院民主党はイランに対する軍事行動と海上封鎖への資金を絞ろうとしたが、土壇場の試みは失敗した。議会は3月までの軍事作戦を賄うつなぎ予算を可決し、政府閉鎖を回避する見通し。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff"
+        },
+        {
+          "title": "キーウで車爆弾により4人死亡、ロシアの攻撃でウクライナ全土の死者は多数",
+          "sev": "high",
+          "label": "国際",
+          "body": "キーウ中心部の車爆弾で軍高官を含む4人が死亡し、ウクライナはテロの疑いとしてロシアを非難している。同日のロシアの攻撃では全土で少なくとも32人が亡くなり、ザポリージャのバス攻撃だけで20人が死亡した。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+        },
+        {
+          "title": "クシュナー氏「ウクライナ戦争終結へ相当な作業が残る」",
+          "sev": "info",
+          "label": "国際",
+          "body": "米特使のクシュナー氏は、ウクライナ軍の規模や安全保障の保証などの協議が残っており、最終的な約束は何もないと述べた。欧州により大きな負担を求める考えも示した。トランプ氏は年末の停戦と、双方1,702人ずつの捕虜交換を発表している。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "カンツバキ",
+          "label": "見頃",
+          "body": "12月上旬の見ごろ予想として、朝倉・乙女サザンカ・勘次郎・獅子頭・立寒椿など多くの品種が挙がっている。冬の庭を彩る花で、品種ごとの違いを見比べやすい。",
+          "places": [
+            [
+              "埼玉県花と緑の振興センター",
+              "埼玉県川口市安行"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#e86a8a",
+            "deep": "#b8325a",
+            "notch": false,
+            "bg": "#e8eef2"
+          },
+          "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/december-2026.html"
+        },
+        {
+          "title": "パンジー",
+          "label": "見頃",
+          "body": "同センターの花壇では、パンジーなどが12月の上旬から下旬まで見ごろ予想になっている。冬の間も色が絶えない花壇として楽しめる。",
+          "places": [
+            [
+              "埼玉県花と緑の振興センター",
+              "埼玉県川口市安行"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#b58be0",
+            "deep": "#7a4fb0",
+            "notch": false,
+            "bg": "#eef0e4"
+          },
+          "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/december-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": [
+        {
+          "title": "浅草・梅酒大発見!",
+          "sev": "info",
+          "label": "梅酒",
+          "body": "全国47都道府県の梅酒約100種類が揃い、ノンアルコール梅酒や梅ジュースも用意される。30分の飲み比べコース(2,400円)や、1杯ずつ選ぶ形式がある。",
+          "place": "台東区・浅草「梅と星」2階「うわのそら」(11:00〜16:00 L.O.、12/15・12/22・1/12〜14・1/19は休み)",
+          "when": "12/2(水)〜1/24(日)",
+          "url": "https://www.enjoytokyo.jp/event/2094781/"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日紹介できる書籍はありません",
+      "books": [
+        {
+          "title": "パランティア",
+          "author": "マイケル・スタインバーガー",
+          "body": "データ分析・AI企業パランティアを扱う NewsPicks パブリッシング刊のビジネス書。",
+          "why": "丸善 丸の内本店のビジネス(経営)で6位(11/12〜11/18)。AI時代の企業像を知る一冊",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+          "cover": ""
+        },
+        {
+          "title": "成長論",
+          "author": "藤田 晋",
+          "body": "実業之日本社刊。サイバーエージェントを率いる藤田晋氏によるビジネス書。",
+          "why": "丸善 丸の内本店のビジネス(経営)で10位(11/12〜11/18)。マネジメントや成長を考える人向け",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/112500232/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Google技師が「無謀なAI開発ペース」を理由に辞職",
+          "sev": "info",
+          "label": "業界",
+          "body": "勤続14年の Google エンジニア、ジェフ・クリングナー氏が、自律兵器向けAIを作らないとの方針からの転換や、自己改善型AI競争への参加への懸念を理由に公に辞職した。他のAI企業でも安全面を理由とした退職が続いていると報じられている。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        },
+        {
+          "title": "Nvidia、チップ転用防止へ「エンドツーエンドのコンプライアンス」モデル",
+          "sev": "info",
+          "label": "規制",
+          "body": "ジェンスン・ファン氏は下院情報委員会で、Nvidia が完成システムを所有したままクラウド事業者に提供し、エンドユーザーの開示や現地検査を求める方針を説明した。シンガポール企業 Megaspeed を介したチップ転用を防げた可能性があるとし、ウォーナー上院議員は1月の再証言を求めている。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        },
+        {
+          "title": "MetaがWhatsAppから個人向けAIアシスタントを12月14日に排除、新興各社は独自アプリへ",
+          "sev": "info",
+          "label": "規制",
+          "body": "Meta は欧州・ブラジル・トルコを除き、WhatsApp 上の他社AIアシスタントを12月14日に締め出す。AIエージェントの Instinct は独自の Android アプリを公開し、英国の競争当局も Meta の対応について調査を始めた。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+        }
+      ]
+    }
+  ]
+}
