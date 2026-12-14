@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-15",
+  "generated": "2026-12-15 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Mitel MiCollab・MiVBに未修正の脆弱性、悪用が進行",
+          "sev": "crit",
+          "label": "悪用確認",
+          "body": "Mitelは12月公表の脆弱性が実際に悪用されていると認めたが、パッチは未公開で、暫定的に更新版の緩和スクリプトを配布している。11月の5件のCVEはCISAのKEVに追加済みで、AWVコンポーネントをインターネットから到達不能にするなどの対策が推奨されている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "Zotero向けMCPサーバーの公式リリースが乗っ取られ、マルウェアを配布",
+          "sev": "high",
+          "label": "影響大",
+          "body": "週1万件超のダウンロードがあるPyPIパッケージzotero-mcp-serverのバージョン0.18.1が、盗まれたメンテナの認証情報で公開され、WindowsとmacOS向けのローダーを含んでいた。0.18.0が最新の安全版で、利用者は認証情報の入れ替えが勧められている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+        },
+        {
+          "title": "メールソフトMailbirdの公式インストーラーと更新にマルウェア混入",
+          "sev": "high",
+          "label": "影響大",
+          "body": "Windows向け64ビット版4.38.2の一部の公式パッケージと自動更新が改ざんされていた。影響は限定的とされるが人数は非公表で、4.39.1以降で検出・削除される。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "ロシア、クリスマスにも停戦を追加で受け入れ",
+          "sev": "info",
+          "label": "国際",
+          "body": "ロシアは12月24〜26日の戦闘停止を新たに受け入れ、新年や正教会のクリスマスと合わせて3回目の休止となる。クレムリンはトランプ氏の要請によると説明し、ウクライナが応じることが条件としている。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+        },
+        {
+          "title": "EU、スーパーの冷蔵設備へのハッキングでイランに制裁",
+          "sev": "info",
+          "label": "国際",
+          "body": "EUはイラン革命防衛隊のサイバー部隊と将校3人に資産凍結と渡航禁止を科した。10月にフランスの店舗の冷蔵庫が最高50℃まで加熱され、食品の廃棄や火災が起きたことが理由。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks"
+        },
+        {
+          "title": "英政府、ロシアFSBが6月に英エネルギー部門へサイバー攻撃と非難",
+          "sev": "info",
+          "label": "国際",
+          "body": "英国はFSBのセンター16を制裁し、国家による初の同種の攻撃と位置づけた。影響は限定的でエネルギー供給への脅威はなかったとされ、ロシアは根拠がないと否定している。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+        },
+        {
+          "title": "Instagram・Facebook・WhatsAppで大規模障害、復旧",
+          "sev": "info",
+          "label": "国際",
+          "body": "Metaは内部システムの技術的問題が原因でサイバー攻撃ではないと説明した。ピーク時の障害報告はInstagramで3万件超に達した。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "スイセン",
+          "label": "見頃入り",
+          "body": "千葉・鋸南町の江月水仙ロードは、例年12月中旬〜1月末が見頃とされる日本三大水仙群生地の一つ。全長約3km、片道30〜40分の散策路で、今季の開花状況は鋸南町観光協会(0470-55-1683)で要確認。",
+          "places": [
+            [
+              "江月水仙ロード",
+              "千葉県・鋸南町"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 6,
+            "color": "#fff6c9",
+            "deep": "#f2b705",
+            "notch": false,
+            "bg": "#e4efe4"
+          },
+          "url": "https://maruchiba.jp/spot/detail_10367.html"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": [
+        {
+          "title": "浅草・梅酒大発見!",
+          "sev": "info",
+          "label": "梅酒",
+          "body": "全国47都道府県の梅酒約100種を飲み比べできる。30分試飲し放題コース2,400円のほか、ノンアルコール梅酒もある。12/15・12/22は休み。",
+          "place": "台東区・浅草「梅と星」2階",
+          "when": "12/2(水)〜1/24(日)",
+          "url": "https://www.enjoytokyo.jp/event/2094781/"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日は新たに確認できた書籍情報はありません",
+      "books": []
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "OpenAI、音声でPCを操作する「Skydive」を公開",
+          "sev": "info",
+          "label": "製品",
+          "body": "ChatGPTデスクトップの機能で、既存の音声機能の17倍の速さをうたう。Proプラン向けで、$100プランは週約5時間の利用枠。モデル内部を監視するプローブと推論システムの二段構えで安全性を確保する。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "title": "Google、Gmail・カレンダー連携の「Geminiエージェント」を提供開始",
+          "sev": "info",
+          "label": "製品",
+          "body": "専用の「Agent」タブで調べ物や注文、店舗への電話までこなす。米国・カナダ・豪州・韓国で順次展開され、他国は来年の予定。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "title": "Apple、Siri RecapとLive Rewindを27.3から外す",
+          "sev": "info",
+          "label": "製品",
+          "body": "両機能は調整のため延期され、ベータ版では引き続き使える。27.3ではSiriと標準アプリの連携やSiriの対応言語・デバイス拡大が中心になる。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        }
+      ]
+    }
+  ]
+}
