@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-16 05:44",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "ASP.NET/IIS の重大脆弱性「NemesIIS」を狙う自己拡散ワームが拡大",
+          "sev": "crit",
+          "label": "CVSS 9.8",
+          "body": "認証なしでリモートコード実行が可能な CVE-2026-142748 が悪用され、IIS サーバーに感染を広げるワームが確認されました。Huntress は12日時点で約3,000組織・3,395台超の被害を報告しており、パッチ適用後もウェブシェルが残る場合があるため、侵害調査と認証情報の更新が必要です。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        },
+        {
+          "title": "Citrix NetScaler SVM の認証バイパスが悪用、AI エージェントによる攻撃の疑い",
+          "sev": "crit",
+          "label": "CVSS 9.4",
+          "body": "CVE-2026-141110 は管理インターフェースへの認証なしアクセスを許すもので、Defused Cyber はAIエージェントとみられる攻撃者が約6時間にわたり設定情報を盗んだと報告しています。修正版は前週に公開済みで、管理画面を信頼できないネットワークに公開しないことが推奨されています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "オープンソースの Bex でサプライチェーン攻撃、CI の秘密情報が公開ログに流出",
+          "sev": "high",
+          "label": "影響大",
+          "body": "メンテナーの Git 名義で不正コミットが main に直接プッシュされ、CI スクリプトに認証情報を集める処理とログのマスキング回避が仕込まれました。本番用の Kubernetes 設定などが公開ビルドログに出力されたため、Socket は影響を受けたワークフローの秘密情報をすべて失効させるよう勧めています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+        },
+        {
+          "title": "暗号資産エクスプローラ Etherscan のサーバーが IIS/ASP.NET の脆弱性で侵害",
+          "sev": "high",
+          "label": "影響大",
+          "body": "Etherscan は NemesIIS と IIS2Bleed を悪用された形跡が一部サーバーで見つかったと14日に公表し、パッチ適用と鍵・認証情報のローテーションを進めています。影響範囲は調査中で、同社は利用者にフィッシングへの注意を呼びかけています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "ロシアとウクライナ、開戦以来最大の捕虜交換",
+          "sev": "info",
+          "label": "国際",
+          "body": "ベラルーシのホメリ州で双方500人ずつ計1,000人が交換され、米国とUAEが仲介しました。トランプ氏は全体で3,404人が帰還する枠組みだと述べ、ロシアはクリスマスと年末年始に48時間ずつの停戦を発表しています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+        },
+        {
+          "title": "フランス、15歳未満のSNS禁止法案を1月18日に国民議会へ",
+          "sev": "info",
+          "label": "規制",
+          "body": "欧州委員会が前に進めてよいとの姿勢を示したことを受け、政府は法案を提出する方針です。7月に可決した前回の法律が憲法院に違憲とされたため、今回は再挑戦で、豪州や英国の規制に続く動きです。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children"
+        },
+        {
+          "title": "インド西ベンガル州の炭鉱で爆発、50人以上が閉じ込め",
+          "sev": "info",
+          "label": "災害",
+          "body": "チナクリ第3炭鉱で爆発から36時間が経過し、少なくとも50人が坑内に取り残されています。メタンの蓄積が原因とみられ、有毒ガスや高温で救助が難航しています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+        },
+        {
+          "title": "ホルムズ海峡でカタールのLNG船が「未確認の物体」に被弾",
+          "sev": "info",
+          "label": "中東",
+          "body": "Nakilat によると LNG 船 Al Kharsaah が15日に被弾しましたが、乗組員に負傷者はいません。カタール船籍のガス運搬船が絡む事案は最近3件目で、同社は環境への影響を調べています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "サザンカ",
+          "label": "見頃",
+          "body": "国営昭和記念公園の12/14時点の開花情報で見頃とされています。園内の20番交差点付近で見られます。",
+          "places": [
+            [
+              "国営昭和記念公園",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f4b6c8",
+            "deep": "#d9627f",
+            "notch": false,
+            "bg": "#e3efe0"
+          },
+          "url": "https://www.showakinen-koen.jp/"
+        },
+        {
+          "title": "ソシンロウバイ",
+          "label": "開花始め",
+          "body": "同公園の16番交差点付近で咲き始めています。甘い香りの黄色い花で、これから見頃に向かいます。",
+          "places": [
+            [
+              "国営昭和記念公園",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 8,
+            "color": "#f6e27a",
+            "deep": "#d8b43a",
+            "notch": false,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://www.showakinen-koen.jp/"
+        },
+        {
+          "title": "スノードロップ",
+          "label": "開花始め",
+          "body": "同公園の花木園の園路沿いで咲き始めています。白い小さな花が下向きに咲きます。",
+          "places": [
+            [
+              "国営昭和記念公園 花木園",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 3,
+            "color": "#ffffff",
+            "deep": "#bcd9b8",
+            "notch": true,
+            "bg": "#e6eef5"
+          },
+          "url": "https://www.showakinen-koen.jp/"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": []
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "books": [
+        {
+          "title": "エンタープライズ バイブコーディングの衝撃",
+          "author": "三井住友ファイナンス&リース デジタルラボ",
+          "body": "AI を使った「バイブコーディング」を企業が導入する際のテーマを扱う日経BP刊のビジネス書です。",
+          "why": "丸善 丸の内本店のビジネス(経営)週間ランキング(11/26〜12/2)で1位",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/120800234/",
+          "cover": ""
+        },
+        {
+          "title": "システムゼロ",
+          "author": "池田 朋弘/尾原 和啓",
+          "body": "PHP研究所から刊行されたビジネス書です。",
+          "why": "同ランキングで2位。AI 関連の話題書として",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/120800234/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "英CMA、WhatsApp に他社 AI エージェントの利用を認めるよう命令",
+          "sev": "info",
+          "label": "規制",
+          "body": "Meta が Instinct のエージェントを遮断したことを受け、競争・市場庁が調査継続中の暫定措置として命じました。Meta は、AI アシスタントは他の経路でも入手できると反論しています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        },
+        {
+          "title": "Nvidia、一部 AI チップの中国向け出荷を停止と報道",
+          "sev": "info",
+          "label": "業界",
+          "body": "ロイター報道として、輸出規制上は認められていても L20 などの4製品を停止し、12月出荷分も取り消したとされます。CEOへの転売疑惑の調査が背景との見方があり、同社はコメントしていません。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "title": "Perplexity、評価額350億ドルで資金調達 Nvidia も参加",
+          "sev": "info",
+          "label": "投資",
+          "body": "CEO によると調達額は非公表で、企業向けが売上の48%を占めるといいます。2025年9月の評価額200億ドルから大きく上がりました。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        },
+        {
+          "title": "Claude アプリ、説明するだけでウィジェットを作成可能に",
+          "sev": "info",
+          "label": "製品",
+          "body": "Pro・Max・Ultra の利用者が、iOS と Android のホーム画面向けウィジェットを自然言語で作れるようになりました。Android 12 以降、または iOS/iPadOS 26.4 以降が必要です。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        }
+      ]
+    }
+  ]
+}
