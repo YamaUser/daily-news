@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-20",
+  "generated": "2026-12-20 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Linux カーネルの TCP 脆弱性(CVSS 9.8)、MPTCP 無効でも発火可能と Project Zero が実証",
+          "sev": "crit",
+          "label": "CVSS 9.8",
+          "body": "IPv4 の TCP 接続確立処理の競合で use-after-free が起き、認証なしで root 権限のコード実行につながり得ます。Google Project Zero が通常の TCP 接続でも再現できると示しました。攻撃の報告はなく、修正版カーネルへの更新と再起動が必要です。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+        },
+        {
+          "title": "VMware ESX/Workstation/Fusion に CVSS 9.3 の重大脆弱性3件、VM エスケープの恐れ",
+          "sev": "crit",
+          "label": "CVSS 9.3",
+          "body": "Broadcom は計13件の脆弱性を修正し、うち3件は仮想グラフィックスやネットワークアダプタ経由で VM からホストへ脱出できる恐れがあるものです。悪用の報告は確認できていませんが、修正版への更新が必要です。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        },
+        {
+          "title": "Acronis Backup の cPanel/WHM 向けプラグインの権限昇格2件が悪用され KEV 入り",
+          "sev": "high",
+          "label": "KEV 追加",
+          "body": "CVE-2026-152070 と CVE-2026-152079(いずれも CVSS 8.8)が実際に悪用されており、CISA が KEV に追加しました。Linux のホスティングサーバーで権限昇格に使われます。バージョン 1.9.3 HF5 以降で修正されています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": []
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "トランプ氏、貿易赤字を理由に在韓米軍の撤収を示唆",
+          "sev": "info",
+          "label": "国際",
+          "body": "トランプ大統領は18日、李在明大統領との会談で、貿易と軍事費負担で合意できなければ約2万8500人の在韓米軍を引き揚げる可能性に言及しました。韓国側は国防費をGDP比3.5%まで引き上げる長期目標を説明しました。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+        },
+        {
+          "title": "米政権、議会の休会直前にイスラエルへの武器売却を通知、民主党が「議会回避」と批判",
+          "sev": "info",
+          "label": "国際",
+          "body": "国務省は議会の休会前にイスラエル向けを含む武器売却を通知しました。民主党の有力議員らは透明性を欠くと批判し、国務省は米国の対イスラエル支援は揺るぎないと述べています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+        },
+        {
+          "title": "マドゥロ氏拘束作戦の機密情報で賭けた米兵、予測市場の賭けで有罪評決",
+          "sev": "info",
+          "label": "国際",
+          "body": "マンハッタンの連邦陪審は、ベネズエラへの作戦に関する機密の説明を基にポリマーケットで賭けた米陸軍曹長を電信詐欺で有罪としました。他の4件は無罪で、量刑は来年6月25日に言い渡される予定です。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "サネカズラ",
+          "label": "咲いている",
+          "body": "国営昭和記念公園の12月10日付の花だよりで、サザンカやソシンロウバイなどとともに開花が紹介されています。現在の状況は公園の花だよりで確認してください。",
+          "places": [
+            [
+              "国営昭和記念公園",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#e8837a",
+            "deep": "#c4554d",
+            "notch": false,
+            "bg": "#eef2e3"
+          },
+          "url": "https://www.showakinen-koen.jp/flower-information/"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": []
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "books": [
+        {
+          "title": "ヒトとAI",
+          "author": "岡野原 大輔",
+          "body": "AI時代の人とAIの関わりを扱う新書です(内容は書名と書店ランキングでの確認に基づきます)。",
+          "why": "丸善 丸の内本店の新書3位、紀伊國屋書店 新宿本店の新書5位(12月第2週)",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/121500235/",
+          "cover": ""
+        },
+        {
+          "title": "「5年目社員」の離職の防ぎ方",
+          "author": "尾澤 まりこ",
+          "body": "若手中堅社員の離職防止を扱うマネジメント書です(内容は書名とランキングでの確認に基づきます)。",
+          "why": "丸善 丸の内本店の経営3位、日本橋店のビジネス・経済3位(12月第2週)",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/121500235/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Anthropic、次期 Opus で事前学習研究を制限へ、競合排除との批判も",
+          "sev": "info",
+          "label": "規制",
+          "body": "共同創業者は、次期 Opus が LLM の事前学習に関する研究を妨げる方針を示し、その作業は旧モデルで続けるよう説明しました。危険なモデルや開発の暴走を防ぐためとしていますが、安全を口実に競合を妨げているとの批判も出ています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        },
+        {
+          "title": "EFF、Google 検索の AI 機能を誰でもオフにできるよう要求、AI 除去拡張機能も公開",
+          "sev": "info",
+          "label": "規制",
+          "body": "FTC との和解で Google は学校向けに検索の AI 機能を無効にできるようにします。EFF はこれを全利用者に広げるよう求め、Google と Bing の AI 概要を隠す拡張機能も公開しました。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        },
+        {
+          "title": "JPモルガンとウェルズ・ファーゴ、Anthropic の調査を開始、2031年に年商1兆ドル超と予測",
+          "sev": "info",
+          "label": "経済",
+          "body": "両社は強気の評価で調査を始め、計算資源への大規模投資を前提に高い売上を見込みます。一方で同社が掲げる開発ペース抑制や、州司法長官による提訴といった逆風も報じられています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+        }
+      ]
+    }
+  ]
+}
