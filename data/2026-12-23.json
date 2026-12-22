@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23 05:42",
+ "sections": [
+  {
+   "id": "vuln",
+   "title": "重大な製品脆弱性",
+   "emptyText": "新たな重大脆弱性の報告はありません",
+   "items": [
+    {
+     "title": "OpenWrt の uhttpd に13年来の脆弱性(CVSS 9.8)、ログイン前にルート権限でコマンド実行",
+     "sev": "crit",
+     "label": "CVSS 9.8",
+     "body": "OpenWrt の Web 管理画面を担う uhttpd(uhttpd-mod-ubus)に、認証なしで root としてコマンドを実行できる欠陥が見つかった。25.12.7 以降で修正済みだが、24.10 以前には修正がない。現時点で悪用の報告や KEV 登録はなく、管理画面へのアクセス制限などの回避策が案内されている。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    }
+   ]
+  },
+  {
+   "id": "incident",
+   "title": "重大セキュリティインシデント",
+   "emptyText": "大きなインシデントの報道はありません",
+   "items": [
+    {
+     "title": "W3C が HTML 検証ツールの欠陥を突かれ侵入、全アカウントのパスワードを初期化",
+     "sev": "high",
+     "label": "影響大",
+     "body": "攻撃者は OSS の Nu HTML Checker の重大な欠陥(CVSS 9.8)経由で W3C の内部に32時間侵入し、パスワードのハッシュや職員・理事のメール、社内文書などを持ち出した。W3C は全パスワードと内部の認証情報を入れ替え、検証サービスを停止している。悪用の形跡は今のところ確認されていない。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+     "title": "米司法省、ShinyHunters 関係者2人の起訴状を公開、60社超への侵入と恐喝が対象",
+     "sev": "info",
+     "label": "事件",
+     "body": "フランス在住の2人が、60社超からのデータ窃取と身代金要求、犯罪フォーラム BreachForums の運営に関与したとされる。うち1人は30件以上の被害者から3,000万ドル超を要求し、690万ドル超を受け取ったと主張されている。両名は2025年にフランスで逮捕済み。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "世界のホットニュース",
+   "items": [
+    {
+     "title": "ペルー南部で地すべり、バスなどが川に流され少なくとも23人死亡",
+     "sev": "info",
+     "label": "国際",
+     "body": "プーノ州サンガバン地区で土砂が高速道路を200メートル以上押し流し、車両が川に流された。約100人が負傷し、捜索が続いている。政府は全国に非常事態を宣言し、エルニーニョによる大雨が背景とされる。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river"
+    },
+    {
+     "title": "セルビアの爆発事故、死者20人に ロシアは関与を否定",
+     "sev": "info",
+     "label": "国際",
+     "body": "12日にベオグラード郊外の国営火薬工場で起きた爆発の死者が20人になった。当局は破壊工作の可能性を排除しておらず、米情報機関がロシア軍情報部の関与を指摘したと報じられたが、クレムリンは否定している。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement"
+    },
+    {
+     "title": "マクロン仏大統領、レバノンへの多国籍部隊派遣に前向き姿勢",
+     "sev": "info",
+     "label": "国際",
+     "body": "UNIFIL の任期が年末で切れるのを前に、マクロン氏は枠組みが明確なら新たな多国籍部隊を検討する考えを示した。イスラエルは仏軍に懸念を示し、ヒズボラは派遣されれば占領軍とみなすと反発している。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon"
+    }
+   ]
+  },
+  {
+   "id": "flower",
+   "title": "いま見頃の花",
+   "emptyText": "今日確認できた見頃情報はありません",
+   "flowers": [
+    {
+     "title": "ツバキ(椿)",
+     "label": "見頃",
+     "body": "埼玉県花と緑の振興センターの12月の見頃予報では、下旬は『太平椿』などのツバキ類が見られるとされている。パンジーなど花壇の花も楽しめる。",
+     "places": [
+      [
+       "埼玉県花と緑の振興センター",
+       "埼玉県・川口市安行"
+      ]
+     ],
+     "image": null,
+     "art": {
+      "petals": 5,
+      "color": "#e8556d",
+      "deep": "#b52a47",
+      "notch": false,
+      "bg": "#e6efe2"
+     },
+     "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/december-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "event",
+   "title": "都内イベント",
+   "emptyText": "直近の該当イベントは見つかりませんでした",
+   "items": [
+    {
+     "title": "浅草・梅酒大発見!",
+     "sev": "info",
+     "label": "梅酒",
+     "body": "全国47都道府県の梅酒100種類を飲み比べられる。ノンアルコール梅酒もあり、30分飲み放題コースや1杯ずつ選ぶ方法がある。休業日は1/12〜14、1/19。",
+     "src": "enjoytokyo.jp",
+     "url": "https://www.enjoytokyo.jp/event/2094781/",
+     "place": "台東区・梅と星(浅草2-2-4)",
+     "when": "〜1/24(日) 11:00〜16:00(L.O)"
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "title": "おすすめビジネス書",
+   "books": [
+    {
+     "title": "感動AI",
+     "author": "八木 典裕/中原 柊",
+     "body": "AI を使って顧客の感動体験をつくる考え方を扱う、東洋経済新報社のビジネス書。",
+     "why": "丸善 日本橋店のビジネス・経済で1位(11/26〜12/2集計)",
+     "url": "https://bookplus.nikkei.com/atcl/column/060800081/120800234/",
+     "cover": ""
+    },
+    {
+     "title": "エンタープライズ バイブコーディングの衝撃",
+     "author": "三井住友ファイナンス&リース デジタルラボ",
+     "body": "AI を使った開発手法『バイブコーディング』を企業で活用する際の論点をまとめた日経BP の本。",
+     "why": "丸善 丸の内本店のビジネス(経営)で1位(11/26〜12/2集計)",
+     "url": "https://bookplus.nikkei.com/atcl/column/060800081/120800234/",
+     "cover": ""
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "title": "マーケット",
+   "market": true
+  },
+  {
+   "id": "ai",
+   "title": "AI関連",
+   "items": [
+    {
+     "title": "OpenAI、セキュリティ向け『GPT-6.2 Cyber』を限定提供し利用制限も緩和",
+     "sev": "info",
+     "label": "モデル",
+     "body": "防御側の専門家向けプログラム Daybreak の参加者に、レッドチーム用途のモデルを提供する。OpenAI は自社ベンチマークで他社モデルを上回ったとするが、価格は未公表で、暗号研究への新たな制限には批判も出ている。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+     "title": "インドの非営利団体、WhatsApp の Meta AI『Muse』の差し止めを競争当局に申立て",
+     "sev": "info",
+     "label": "規制",
+     "body": "他社の AI アシスタントへのアクセスを回復しない限り Muse の提供を禁じるよう求めている。英国・EU・ブラジルでも同様の規制対応が進んでおり、インド当局はまだ追加情報を求めていない。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+     "title": "Cognition、AI コーディングエージェント『Devin』の iPhone・iPad 版を公開",
+     "sev": "info",
+     "label": "製品",
+     "body": "スマホから作業を開始し、確認が必要な場面で通知を受けてプルリクエストを確認・マージできる。アプリは無料で、Pro は月25.99ドル、Max は月259.99ドル。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    }
+   ]
+  }
+ ]
+}
