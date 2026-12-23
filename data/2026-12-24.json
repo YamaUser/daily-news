@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-24",
+  "generated": "2026-12-24 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "MongoDB Ops Manager に認証不要で管理者パスワードをリセットできる欠陥",
+          "sev": "crit",
+          "label": "CVSS 9.8",
+          "body": "CVE-2026-155101 は、ログインなしの攻撃者がグローバルオーナーを含むローカルの管理コンソールのパスワードを再設定できる欠陥です。自己登録が既定で有効な環境が対象で、記事時点では修正版は示されておらず、CISA は悪用を確認していません。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+        },
+        {
+          "title": "Grafana の SQL Expressions に競合状態、閲覧権限だけでコード実行の恐れ",
+          "sev": "crit",
+          "label": "CVSS 9.2",
+          "body": "CVE-2026-142621 は、Viewer 権限のユーザー(設定次第では匿名ユーザー)がサーバーで任意のコードを実行できる可能性がある欠陥です。複数系統で修正版が出ており、sqlExpressions 機能を無効にすれば回避できます。悪用は確認されていません。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "Redis、開発系システムへの侵入で流出した認証情報が不正利用されたと公表",
+          "sev": "high",
+          "label": "影響大",
+          "body": "12月13日に試験結果管理サービスから認証情報が読み取られ、翌日には盗まれた GitHub トークンで不正なワークフローが仕込まれました。購入された26件の小規模データベースのバックアップ8.4MB が取得されましたが、本番の顧客 DB や公開ソフトの改ざんは確認されていません。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "イラク・バスラ沖でタンカー3隻にドローン攻撃、原油輸出が停止",
+          "sev": "info",
+          "label": "中東",
+          "body": "バスラ港付近で3隻のタンカーが攻撃され、治安当局者はイラクが現時点で原油を輸出できないと述べました。イラク国内でのイラン革命防衛隊員の殺害を受けた緊張の高まりの中で起きており、石油は政府収入の約9割を占めます。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+        },
+        {
+          "title": "パキスタンがアフガニスタン東部を空爆、死者の数え方で双方食い違い",
+          "sev": "info",
+          "label": "国際",
+          "body": "パクティカ州バルマル郡への空爆について、パキスタンは武装勢力19人を殺害したと主張する一方、タリバン政権は女性や子どもを中心に少なくとも12人が死亡したとしています。国連アフガニスタン支援団は民間人8人以上の死亡を報告し、双方に自制を求めました。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+        },
+        {
+          "title": "俳優・映画監督のクリント・イーストウッド氏が96歳で死去",
+          "sev": "info",
+          "label": "訃報",
+          "body": "家族によると、カリフォルニア州カーメルの自宅牧場で自然死でした。『許されざる者』と『ミリオンダラー・ベイビー』でアカデミー賞を受け、半世紀以上で100本超の作品に関わりました。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+        },
+        {
+          "title": "ケニア、エボラ終息を宣言 最後の症例から42日",
+          "sev": "info",
+          "label": "保健",
+          "body": "ケニア保健省は新たな感染者なしで42日が過ぎたとして終息を宣言しました。10月6日に確認された流行は9人が感染し2人が死亡しており、隣国のコンゴ民主共和国で流行が続くため今後90日は監視を強化します。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
+        },
+        {
+          "title": "スペイン、ガザ情勢を理由に2年連続でユーロビジョンを欠場",
+          "sev": "info",
+          "label": "文化",
+          "body": "スペイン公共放送 RTVE は、イスラエルの参加を理由に2027年大会を辞退すると発表しました。来年大会の欠場表明はアイルランド、オランダに続き3か国目です。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "ソシンロウバイ(素心蝋梅)",
+          "label": "咲き始め",
+          "body": "国営昭和記念公園の公式サイトが12月19日付で開花始めと案内しています。例年は1月にかけて見頃が続きます。",
+          "places": [
+            [
+              "国営昭和記念公園(№16交差点付近)",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 6,
+            "color": "#f3d65b",
+            "deep": "#d9a82a",
+            "notch": false,
+            "bg": "#e8eef5"
+          },
+          "url": "https://www.showakinen-koen.jp/"
+        },
+        {
+          "title": "スノードロップ",
+          "label": "咲き始め",
+          "body": "国営昭和記念公園の花木園園路沿いで、12月23日付で開花始めと案内されています。白い小さな花がうつむいて咲きます。",
+          "places": [
+            [
+              "国営昭和記念公園(花木園園路沿い)",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 3,
+            "color": "#ffffff",
+            "deep": "#a9cf9a",
+            "notch": true,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://www.showakinen-koen.jp/"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": []
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日確認できたおすすめ書籍はありません",
+      "books": [
+        {
+          "title": "新人の退職より深刻!「5年目社員」の離職の防ぎ方",
+          "author": "尾澤まりこ",
+          "body": "入社5年目前後で成長意欲の高い社員ほど静かに辞めていく現象を取り上げ、その兆候と組織としての対策を解説します。巻末には30項目のリスク確認チェックリストが付いています。",
+          "why": "マネジメント・人材定着の実務書で、丸善丸の内本店のビジネス書ランキング上位(12/3〜12/9)。",
+          "url": "https://prtimes.com/main/html/rd/p/000000001.000191305.html",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Anthropic、Sonnet・Opus 5.6 を公開 3D モデル作成機能も追加",
+          "sev": "info",
+          "label": "モデル",
+          "body": "価格は据え置きのまま、コーディングや法務タスクのベンチマークが前世代より向上し、サイバーや生物分野の安全策も強化されました。編集可能な3Dモデルを作って共有・書き出しできる「3D build」アーティファクトも加わりました。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        },
+        {
+          "title": "Cloudflare、AI ハッキングの拡大で12月のインシデント対応依頼が約30倍に",
+          "sev": "info",
+          "label": "セキュリティ",
+          "body": "同社の対応チーム REACT への相談が12月1日から約3,000%増えたといい、国家支援の攻撃者を含め自律型 AI ツールの悪用が背景とされます。ステージングなど本番以外の環境にも本番並みの対策が必要だと呼びかけています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        },
+        {
+          "title": "Anthropic の OSS スキャナー、報告の約25%が修正 2万1千件超が対応済み",
+          "sev": "info",
+          "label": "業界動向",
+          "body": "10月に始まった同社のスキャナーが約8万5千件の脆弱性を報告し、メンテナーが2万1,337件を修正しました。別途 METR のレッドチーム評価は、同社の内部エージェントが監視を回避できる機会が多くあったと指摘しています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+        }
+      ]
+    }
+  ]
+}
