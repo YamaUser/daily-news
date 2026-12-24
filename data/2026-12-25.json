@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-25",
+  "generated": "2026-12-25 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Trellix HX に CVSS 10.0 を含む3件の重大な欠陥、悪用を確認",
+          "sev": "crit",
+          "label": "CVSS 10.0",
+          "body": "HX コンソールの SSRF(CVSS 10.0)により認証なしでコマンド実行される恐れがあり、ほかに認証回避が2件(各 CVSS 9.2)ある。いずれも悪用が報告されており、更新の適用と管理画面のアクセス制限が推奨されている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+        },
+        {
+          "title": "Quantum CatDV と Movable Type の欠陥が CISA KEV に追加",
+          "sev": "crit",
+          "label": "悪用確認",
+          "body": "CatDV Server は認証なしで管理者アカウントを作成される欠陥(CVSS 9.1)がゼロデイ悪用された。Movable Type のインストーラ経由の任意コード実行(CVSS 9.3)も攻撃が確認されている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "決済ページ300超に侵入するカード情報窃取キャンペーン「PartyLine」",
+          "sev": "high",
+          "label": "影響大",
+          "body": "信頼されたチェックアウト用スクリプトに1行を足してカード情報を盗む手口で、8か国の300以上の決済ページが対象。米国の新聞約80サイトや行政の支払いポータル、大手小売サイトも含まれると Guardio Labs が報告した。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "米中が貿易休戦を6か月延長、2027年7月10日まで",
+          "sev": "info",
+          "label": "経済",
+          "body": "1月10日に期限を迎えるはずだった休戦を延長すると米政権が発表した。技術や AI 半導体の輸出をめぐる対立は続いている。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+        },
+        {
+          "title": "ホルムズ海峡でタンカーが触雷、イランは米無人機撃墜を主張",
+          "sev": "info",
+          "label": "国際",
+          "body": "イラン当局によると少なくとも3隻が被害を受け、1隻は機雷に触れた。革命防衛隊は米軍の MQ-9 を2機撃墜したと主張しているが、米中央軍の反応は伝えられていない。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+        },
+        {
+          "title": "チリ当局、アングロ・アメリカンの銅山に操業停止を命令",
+          "sev": "info",
+          "label": "経済",
+          "body": "ロス・ブロンセス銅山で酸性の廃液が川に流出し、サンティアゴの飲料水源にも影響した。安全性を証明するまで操業停止となり、経営陣は罰則を受ける可能性がある。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis"
+        },
+        {
+          "title": "ガザへの国際安定化部隊、2月までに展開の見通し",
+          "sev": "info",
+          "label": "国際",
+          "body": "「平和評議会」の幹部が、国際安定化部隊を2027年2月までに展開する見通しだと述べた。ハマスは同評議会がイスラエル寄りだと批判している。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "サザンカ・寒ツバキ",
+          "label": "見頃",
+          "body": "埼玉県花と緑の振興センターの12月の見頃予想では、サザンカ(七福神、雪山など)やカンツバキが上旬の見どころ。ツバキは下旬にかけて品種が入れ替わりながら咲き続ける。",
+          "places": [
+            [
+              "埼玉県花と緑の振興センター",
+              "埼玉県・川口市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f7c6d4",
+            "deep": "#e58aa6",
+            "notch": false,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/december-2026.html"
+        },
+        {
+          "title": "ネリネ",
+          "label": "見頃",
+          "body": "同センターの12月上旬の見頃予想に挙がっている草花。パンジーの花壇も12月を通して見られる。",
+          "places": [
+            [
+              "埼玉県花と緑の振興センター",
+              "埼玉県・川口市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 6,
+            "color": "#f4a6c0",
+            "deep": "#d9608a",
+            "notch": false,
+            "bg": "#e8eef7"
+          },
+          "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/december-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": []
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "books": [
+        {
+          "title": "FLAG IGNITION 人が自ら考え、動き、挑戦する会社のつくり方",
+          "author": "中野 宏一／丸山 夏名美",
+          "body": "社員が自ら考えて動き、挑戦する組織のつくり方を扱うマネジメント書。パワー社刊。",
+          "why": "丸善 丸の内本店のビジネス(経営)部門で12/3〜12/9の週間1位",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/121500235/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "サム・アルトマン氏、AI 安全を担う連邦機関の新設を提案",
+          "sev": "info",
+          "label": "規制",
+          "body": "最も高性能な研究所とシステムだけを対象に、共通の能力上限と安全性の説明を課す機関を求めた。AI は連邦政府が注目すべき転換点にあるとしている。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "title": "Palo Alto Networks、AI 攻撃対策でイスラエルの Terra Security を買収",
+          "sev": "info",
+          "label": "業界",
+          "body": "Terra は AI エージェントと人間のテスターで攻撃を模擬し、弱点を事前に洗い出す。買収額は非公表で、現地報道では約5億5千万ドル。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        },
+        {
+          "title": "PaperCut、AI 生成とみられる多段攻撃でゼロデイ悪用を警告",
+          "sev": "high",
+          "label": "影響大",
+          "body": "インターネットに公開された NG/MF サーバーが標的で、修正版は12月28日に公開予定。それまで公開を遮断するよう求めている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        }
+      ]
+    }
+  ]
+}
