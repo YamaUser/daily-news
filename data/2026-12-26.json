@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-26",
+  "generated": "2026-12-26 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Adminer に CVSS 9.8 の認証前 RCE、Docker 最新タグは未修正版のまま",
+          "sev": "crit",
+          "label": "CVSS 9.8",
+          "body": "PostgreSQL ドライバ使用時にログイン画面から認証なしでコード実行が可能になる欠陥で、6.3.3 までが影響を受けます。6.3.4 で修正済みですが、報道時点で Docker の latest タグは脆弱な 6.3.2 のままで、PoC も公開されています(悪用の報告はなし)。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "Eclipse Adoptium の署名鍵が流出、Temurin 17 の配布リンクが外部ホストに改ざん",
+          "sev": "high",
+          "label": "影響大",
+          "body": "CI ログに漏れた秘密情報で Temurin 17 の配布リンクが約4分間外部ホストに書き換えられました。リリース本体は改ざんされていないとされ、Adoptium は鍵を更新し配布 API を停止して検証を進めています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "米大統領、中国向け先端 AI チップ規制法に署名へ、中国は対抗措置を警告",
+          "sev": "info",
+          "label": "国際",
+          "body": "議会が全会一致に近い形で通した輸出管理法は、Nvidia の Blackwell など先端チップの対中輸出禁止を最低18か月維持する内容です。中国大使館は「断固たる対抗措置」を警告しました。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        },
+        {
+          "title": "フィンランド、ロシアの巡航ミサイルを撃墜した可能性",
+          "sev": "info",
+          "label": "国際",
+          "body": "フィンランド空軍機が中部の森林上空で、武装した Kh-101 巡航ミサイルとみられるものを迎撃した可能性があります。確認されれば侵攻開始以来、北欧・バルト地域で初の迎撃で、同国はロシア大使を呼び出しました。負傷者はいません。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+        },
+        {
+          "title": "コンゴ民主共和国の首都キンシャサで洪水、死者115人以上",
+          "sev": "info",
+          "label": "国際",
+          "body": "連日の豪雨で少なくとも115人が死亡、約5,600世帯が被災し12人が行方不明です。排水不備と急速な都市化が被害を拡大させ、大雨は2月まで続く見通しです。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "ツバキ(下旬は太平椿など)",
+          "label": "見頃",
+          "body": "埼玉県花と緑の振興センターの12月の見頃予報では、下旬に「太平椿」「トゥモロー・パークヒル」「初嵐」などのツバキが見頃を迎える見込みです。花壇ではパンジーなども楽しめます。",
+          "places": [
+            [
+              "埼玉県花と緑の振興センター",
+              "埼玉県"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#e8728f",
+            "deep": "#b83a5e",
+            "notch": false,
+            "bg": "#e6efe2"
+          },
+          "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/december-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": []
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日確認できたおすすめ情報はありません",
+      "books": [
+        {
+          "title": "システムゼロ",
+          "author": "池田 朋弘/尾原 和啓",
+          "body": "PHP研究所刊。丸善 丸の内本店のビジネス(経営)部門で、11/26〜12/2の週に2位だった一冊です。",
+          "why": "AI 時代の働き方を考える一冊として書店ランキングで上位",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/120800234/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Cloudflare、12月のサイバー攻撃対応の相談が3,000%増と報告",
+          "sev": "info",
+          "label": "セキュリティ",
+          "body": "国家支援を含む攻撃者が自律型 AI ツールを使い始め、ステージングや開発環境が狙われているといいます。Cloudflare は公開側の全ドメインや API の棚卸しを勧めています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        },
+        {
+          "title": "Anthropic、Sonnet・Opus 5.6 を公開、3D 生成機能を追加",
+          "sev": "info",
+          "label": "モデル",
+          "body": "価格は据え置きのまま、コーディングや法務などの業務系ベンチマークが向上し、サイバーや生物などの安全対策も強化されました。編集可能な 3D モデルを作る「3D Build」アーティファクトも加わっています。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        },
+        {
+          "title": "OpenAI、審査済み防御担当者向けに GPT-6.2 Cyber を公開",
+          "sev": "info",
+          "label": "モデル",
+          "body": "Daybreak Red プログラムの参加者向けに、ガードレールを一部緩めたサイバー特化モデルを提供します。OpenAI は ExploitBench Plus で他社モデルを上回ったと説明していますが、価格は未公表です。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        }
+      ]
+    }
+  ]
+}
