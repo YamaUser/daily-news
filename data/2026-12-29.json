@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29 05:43",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Cacti に認証なしで管理者アカウントを作れる欠陥(Nginx + PHP-FPM 構成)",
+          "sev": "crit",
+          "label": "CVSS 9.8",
+          "body": "Cacti 1.2.0〜1.2.31 で、Nginx が存在しない PHP ファイルへのリクエストをそのまま PHP-FPM に渡す構成だと、未認証で恒久的な管理者を作成できる。PoC は公開済みで修正版は未公開、Nginx 側のファイル存在チェックなどの緩和策が案内されている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+        },
+        {
+          "title": "HaloPSA に未認証でコード実行できる攻撃連鎖(Halo2Shell)、ホスト版が全面停止",
+          "sev": "crit",
+          "label": "PoC公開",
+          "body": "研究者が未ログインで SYSTEM 権限まで到達できる攻撃連鎖の PoC を公開し、Halo はホスト版を全て一時停止した。自己ホスト版には修正版が未提供で、WAF で /api/tickets などへの POST を遮断するよう案内されている。悪用は未確認。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        },
+        {
+          "title": "Apache ActiveMQ Classic に未認証 RCE(CVE-2026-149118)",
+          "sev": "crit",
+          "label": "重大・修正あり",
+          "body": "WebSocket コネクタに到達できるブローカーで、認証なしにコードを実行される。5.14.0〜5.19.12 と 6.0.0〜6.4.0 が対象で、5.19.13 / 6.4.1 で修正済み。CVSS は未付与で、悪用報告や KEV 登録は確認されていない。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "Mistral AI の開発環境「Vibe」のサンドボックスに侵入、ソースコード等が流出の恐れ",
+          "sev": "high",
+          "label": "影響大",
+          "body": "11月上旬、攻撃者が一部の Vibe サンドボックスに侵入し、ソースコードやアップロードファイル、セッション履歴が見られた可能性がある。Mistral は数時間で封じ込めたとするが、実際に何が持ち出されたかは確認できておらず、顧客には保存していた秘密情報の更新を促している。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "米軍がキューバを空爆、国際法違反との指摘相次ぐ",
+          "sev": "high",
+          "label": "国際",
+          "body": "トランプ政権は F-35 による攻撃でキューバのドローン・ミサイル関連施設を爆撃したと説明し、交渉が決裂すれば「終わりではない」と警告した。専門家や国連のグテレス事務総長は国際法違反と批判し、米民主党は戦争権限決議案を提出する構え。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law"
+        },
+        {
+          "title": "セルビア大統領選で学生運動が支持する化学者サイチッチ氏が圧勝",
+          "sev": "info",
+          "label": "国際",
+          "body": "元首相のヴチッチ氏が約14年続けた支配が終わる形で、無所属の教授が得票率84.7%で当選した。10月の議会選でも学生系の名簿が250議席中140議席を得ており、EU 寄りの改革に向かうとみられる。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+        },
+        {
+          "title": "ハシナ元首相、バングラデシュ入国を拒まれる 各地の衝突で9人以上死亡",
+          "sev": "info",
+          "label": "国際",
+          "body": "2024年に亡命した後で初めて帰国を試みたハシナ氏は国境で入国を阻まれ、「来月再び試みる」と語った。支持者と反対派・治安部隊の衝突が各地で起き、少なくとも9人が死亡した。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "サザンカ(山茶花)",
+          "label": "見頃",
+          "body": "国営昭和記念公園の12月24日付の花だよりで、原っぱ東側の園路や20番交差点、日本庭園など園内の各所で見頃とされている。次の花だよりは1月14日の予定。",
+          "places": [
+            [
+              "国営昭和記念公園(原っぱ東側・日本庭園など)",
+              "東京都立川市・昭島市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f4c2d0",
+            "deep": "#d66a8f",
+            "notch": false,
+            "bg": "#e4efe0"
+          },
+          "url": "https://www.showakinen-koen.jp/hanadayori/78576/"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": [
+        {
+          "title": "サンシャインシティ世界のらん展2027",
+          "sev": "info",
+          "label": "花",
+          "body": "関東の蘭愛好会が出す約800株の洋蘭を展示し、苗の販売や寄せ植え体験、栽培教室、講演もある。入場無料。",
+          "place": "豊島区・サンシャインシティ 文化会館2階 展示ホールD",
+          "when": "1/7(木)〜1/11(月・祝)",
+          "url": "https://koubo.jp/press-release/prtimes/c20364_r1201"
+        },
+        {
+          "title": "上野東照宮 冬ぼたん",
+          "sev": "info",
+          "label": "花",
+          "body": "わらぼっちで守られた冬咲きの牡丹や寒ぼたんが約160株並ぶ。開催日程は第三者の旅行サイトの記載で、公式サイトでの確認は取れていない。",
+          "place": "台東区・上野東照宮ぼたん苑",
+          "when": "1/1(金)〜2/23(火・祝)",
+          "url": "https://www.haveagood-holiday.com/en/articles/ueno-toshogu-winter-peony-garden-2027"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "books": [
+        {
+          "title": "AIセキュリティの基本",
+          "author": "藤末 健三",
+          "body": "AI の利用拡大に伴うセキュリティ上のリスクと対策の基本を扱う。",
+          "why": "丸善 丸の内本店のノンフィクション週間ランキング(12/10〜16)で9位",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/122200236/",
+          "cover": ""
+        },
+        {
+          "title": "フィジカルAI",
+          "author": "野村総合研究所/NRIセキュアテクノロジーズ",
+          "body": "実世界で動く AI の動向と、そのセキュリティ上の論点を取り上げた新書。",
+          "why": "丸善 丸の内本店の新書週間ランキング(12/10〜16)で7位",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/122200236/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "オルトマン氏、最高性能 AI 向けの連邦機関創設を提案",
+          "sev": "info",
+          "label": "規制",
+          "body": "OpenAI の CEO は、壊滅的被害を生みうる最先端の AI 開発企業だけを対象とする連邦機関を求めた。能力の上限を共有し、それを超える前に安全性の根拠を示すことを義務づける案で、将来は人間を上回る知能への制限も必要になりうるとしている。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "title": "中国向け先端 AI チップ輸出規制法案、トランプ氏が署名に難色か 中国は対抗措置を警告",
+          "sev": "info",
+          "label": "規制",
+          "body": "上下院が全会一致で可決した法案について、トランプ氏側が共和党議員に「第三次世界大戦になりかねない」と警告したと報じられた。年内に拒否権を使わなければ法律として成立し、中国は「断固たる対抗措置」を表明している。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        },
+        {
+          "title": "Palo Alto Networks、AI 型の侵入テストの Terra Security を買収へ",
+          "sev": "info",
+          "label": "業界",
+          "body": "AI エージェントと人間のテスターで攻撃を模擬する新興企業を取り込み、自社製品に組み込む。価格は非公表だが、報道では5.5億ドルとされる。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        }
+      ]
+    }
+  ]
+}
