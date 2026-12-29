@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30 05:42",
+ "sections": [
+  {
+   "id": "vuln",
+   "title": "重大な製品脆弱性",
+   "emptyText": "新たな重大脆弱性の報告はありません",
+   "items": [
+    {
+     "title": "SonicWall SMA 1000 の認証バイパスと Movable Type のコード実行欠陥が CISA KEV に追加",
+     "sev": "crit",
+     "label": "CVSS 9.8 / 9.3 悪用確認",
+     "body": "CISA は12月28日、SonicWall SMA 1000 の認証回避(CVE-2026-152654、CVSS 9.8)と Six Apart Movable Type の未認証 Perl コード実行(CVE-2026-139968、CVSS 9.3)を悪用確認済みとして KEV に加えた。連邦機関の対応期限は12月31日。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+    },
+    {
+     "title": "ByteDance UI-TARS 系 npm パッケージに CVSS 10.0 の欠陥、悪用中だが修正が npm に未反映",
+     "sev": "crit",
+     "label": "CVSS 10.0 悪用確認",
+     "body": "mcp-http-server など3つの npm パッケージの認証欠落(CVE-2026-81735)で任意コマンドを実行でき、VulnCheck が悪用を確認している。修正は GitHub に取り込まれたが npm へは出ておらず、プロジェクトもアーカイブ済み。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    },
+    {
+     "title": "Laravel Livewire に未認証で PHP コードを実行できる重大欠陥、4.4.14 で修正",
+     "sev": "high",
+     "label": "未認証 RCE",
+     "body": "Livewire 4.3.2〜4.4.13 で、WithPagination を使うコンポーネントに到達できれば APP_KEY の漏えいや任意の PHP 実行につながる。回避策は無く 4.4.14 への更新が必要で、悪用の報告は今のところ無い。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+    }
+   ]
+  },
+  {
+   "id": "incident",
+   "title": "重大セキュリティインシデント",
+   "emptyText": "大きなインシデントの報道はありません",
+   "items": [
+    {
+     "title": "Citrix Endpoint Management のクラウドで顧客データが流出、保存済み認証情報すべての交換を要請",
+     "sev": "high",
+     "label": "影響大",
+     "body": "12月24日に旧版 Apache Axis の既知の欠陥を突かれ、利用者情報や端末の位置履歴、AD・Entra ID のパスワード、各種証明書などが盗まれた可能性がある。Citrix は保存されている全ての資格情報を漏えい扱いにして更新するよう求めている。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+     "title": "Google、Gemini 4 の2モデルのコードが試験環境から盗まれたと公表",
+     "sev": "high",
+     "label": "影響大",
+     "body": "12月24〜25日に従業員の資格情報が悪用され、試験環境から Gemini 4 Hydrogen と Carbon のコードが複製された。Google はモデル改ざんや顧客データへのアクセスは確認されていないとし、法執行機関と調査している。",
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "世界のホットニュース",
+   "items": [
+    {
+     "title": "ブラジル・カナダ・メキシコが米国のキューバ攻撃を共同で非難",
+     "sev": "info",
+     "label": "国際",
+     "body": "3か国の外相が連名で、米軍の攻撃に自制を求め、キューバの主権尊重と民間人保護を訴えた。国連や地域の関係国との対話の仲介にも前向きな姿勢を示している。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba"
+    },
+    {
+     "title": "インド・マニプール州で武装集団の襲撃、ナガ族7人が死亡",
+     "sev": "info",
+     "label": "国際",
+     "body": "12月29日、カムジョン地区で武装した男らがナガ族の住民を襲い、7人が死亡、2人が負傷したと警察が発表した。2023年に始まったメイテイ族とクキ・ゾ族の対立がナガ族にも及んでおり、前州首相は厳しい取り締まりを求めている。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur"
+    },
+    {
+     "title": "米当局、テスラのドアハンドル調査を約370万台に拡大",
+     "sev": "info",
+     "label": "経済",
+     "body": "NHTSA は調査対象を Model Y 約17万4千台から、Model S・X・3・Y とサイバートラックを含む約370万台へ広げた。34件の苦情のうち29件で車内に閉じ込められており、テスラは警告表示の追加と、衝突時に窓を自動で下げるソフト更新を予定している。",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country"
+    }
+   ]
+  },
+  {
+   "id": "flower",
+   "title": "いま見頃の花",
+   "emptyText": "今日確認できた見頃情報はありません",
+   "flowers": [
+    {
+     "title": "ツバキ(椿)",
+     "label": "見頃予想",
+     "body": "埼玉県花と緑の振興センターの12月見ごろ予想では、下旬に「太平椿」「初嵐」などが見頃とされている。実際の開花状況は園の公式ページで確認を。",
+     "places": [
+      [
+       "埼玉県花と緑の振興センター",
+       "埼玉県・川口市安行"
+      ]
+     ],
+     "image": null,
+     "art": {
+      "petals": 5,
+      "color": "#e0516b",
+      "deep": "#b22a47",
+      "notch": false,
+      "bg": "#e8efe0"
+     },
+     "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/december-2026.html"
+    },
+    {
+     "title": "ロウバイ(蝋梅)",
+     "label": "咲き始め",
+     "body": "同センターの見ごろ情報にロウバイと近縁のソシンロウバイが載っており、年末から1月に黄色い花と香りを楽しめる時期に入る。開花の進み具合は現地の最新情報で確認してほしい。",
+     "places": [
+      [
+       "埼玉県花と緑の振興センター",
+       "埼玉県・川口市安行"
+      ]
+     ],
+     "image": null,
+     "art": {
+      "petals": 8,
+      "color": "#f3d35b",
+      "deep": "#c9a227",
+      "notch": false,
+      "bg": "#e6edf3"
+     },
+     "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/january-2027.html"
+    }
+   ]
+  },
+  {
+   "id": "event",
+   "title": "都内イベント",
+   "emptyText": "直近の該当イベントは見つかりませんでした",
+   "items": []
+  },
+  {
+   "id": "book",
+   "title": "おすすめビジネス書",
+   "emptyText": "今日確認できたおすすめ書籍はありません",
+   "books": [
+    {
+     "title": "FLAG IGNITION 人が自ら考え、動き、挑戦する会社のつくり方",
+     "author": "中野 宏一・丸山 夏名美",
+     "body": "個人や組織が大切にする価値観(FLAG)を結びつけ、社員が自分の意思で動き出す状態(IGNITION)をつくるマネジメント論。TOTO、ルネサンス、ゲオHD、日高屋など200社超の支援経験に基づく事例を紹介する。",
+     "why": "丸善 日本橋店のビジネス・経済部門で12月10〜16日の週間1位(日経BOOKプラス)。",
+     "url": "https://koubo.jp/press-release/prtimes/c23465_r68",
+     "cover": ""
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "title": "マーケット",
+   "market": true
+  },
+  {
+   "id": "ai",
+   "title": "AI関連",
+   "items": [
+    {
+     "title": "2027年は AI の利用コストは下がり、開発コストは上がるとの見方",
+     "sev": "info",
+     "label": "業界",
+     "body": "TechCrunch によると、トークン消費量は夏以降89%増えた一方で支出総額は横ばい。高価な最先端モデルの費用対効果に企業が疑問を持ち、GPU や電力などのインフラ費用が重い新興クラウド事業者は再編の可能性があるという。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    },
+    {
+     "title": "Nvidia の2026年の出資は139件、OpenAI や Anthropic など AI 企業に広く投資",
+     "sev": "info",
+     "label": "業界",
+     "body": "PitchBook のデータでは出資件数が2025年の67件から倍増し、2023年以降で100社超の AI スタートアップを支援した。Groq とは約200億ドルのライセンス契約を結んでいる。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+    },
+    {
+     "title": "XPeng CEO、人型ロボット事業は3〜4年で自動車を上回る収益になると予測",
+     "sev": "info",
+     "label": "ロボット",
+     "body": "何小鵬 CEO は TechCrunch に対し、人型ロボット「IRON」を2027年1月に量産開始し、まず店舗や薬局、博物館などの法人向けに展開すると述べた。自動車技術の75%はロボットに転用できるとも語った。",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    }
+   ]
+  }
+ ]
+}
