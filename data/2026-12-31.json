@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-31",
+  "generated": "2026-12-31 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Citrix NetScaler の認証バイパス(CVE-2026-19490)が悪用中、8秒で94セッションを奪取",
+          "sev": "crit",
+          "label": "CVSS 9.3・悪用確認",
+          "body": "8月に修正済みの認証バイパス欠陥が実際に攻撃されている。SOCRadar は12月24日の攻撃で、脆弱な98台のうち94台から有効なセッションCookieを取得できたと報告している。未適用の環境は直ちに更新が必要。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        },
+        {
+          "title": "Ubiquiti が UniFi OS の重大な認証バイパス3件を修正",
+          "sev": "crit",
+          "label": "CVSS 9.6",
+          "body": "UniFi OS の10件の欠陥のうち CVE-2026-162355 と -162356(CVSS 9.6)、-162357(CVSS 9.0)は認証回避につながる。悪用は確認されていないが、Dream Machine や Cloud Gateway など多くの機器が対象で 6.1.13 以降への更新が案内されている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "Apache Software Foundation、公開デモ経由で内部システムとバックアップに侵入される",
+          "sev": "high",
+          "label": "影響大",
+          "body": "Apache Syncope の公開デモ(管理者権限付き)の欠陥を突かれ、内部システム、バックアップ、保存された認証情報に到達された。ASF はプロジェクトのソースコードやリリースへの影響はないとみているが、データが持ち出されたかは未公表。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "スイスが米国とキューバの仲介を申し出、欧州で批判が拡大",
+          "sev": "info",
+          "label": "国際",
+          "body": "米軍によるハバナの軍事施設への空爆を受け、スイスは双方が望めば仲介する用意があると表明した。フランスは国際法違反と非難し、英国は支持できないとするなど、欧州各国の批判が強まっている。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows"
+        },
+        {
+          "title": "ウクライナ和平交渉、1月にアブダビで再開の可能性とクレムリン",
+          "sev": "info",
+          "label": "国際",
+          "body": "クレムリンは米国仲介の新たな協議が早ければ1月に開かれ得ると述べた。一方で戦闘は続き、ロシアの大規模攻撃のなか、両国は350人ずつの捕虜交換を行った。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+        },
+        {
+          "title": "スペイン国王、右派・国民党のフェイホー党首を首相候補に指名",
+          "sev": "info",
+          "label": "国際",
+          "body": "11月の総選挙で社会労働党が敗れたことを受け、国王が国民党党首を指名した。極右ボックスが支持を表明しており、議会での承認が見込まれる。ボックスが入閣すれば民主化後初の極右の国政参加となる。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "ハルサザンカ・サザンカ",
+          "label": "見頃",
+          "body": "埼玉県花と緑の振興センターの見ごろ情報(12月26日掲載)に、サザンカやハルサザンカの品種が見ごろ予想として載っている。冬の庭を彩る花で、日当たりのよい園内で観賞できる。",
+          "places": [
+            [
+              "埼玉県花と緑の振興センター",
+              "埼玉県川口市安行"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f4b6c8",
+            "deep": "#d9648a",
+            "notch": false,
+            "bg": "#e4efe3"
+          },
+          "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/january-2027.html"
+        },
+        {
+          "title": "ウメ(早咲き・夫婦枝垂)",
+          "label": "咲き始め",
+          "body": "同センターの見ごろ予想では、早咲きの「夫婦枝垂」が12月中旬の見ごろとして載っている。例年より早く春の便りを楽しめる。年によって開花時期は変わるため、訪問前に公式情報の確認を。",
+          "places": [
+            [
+              "埼玉県花と緑の振興センター",
+              "埼玉県川口市安行"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#fbe3ea",
+            "deep": "#e58aa6",
+            "notch": false,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://www.pref.saitama.lg.jp/hana-midori/migorojyouhou/january-2027.html"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": []
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日確認できたおすすめ書籍はありません",
+      "books": [
+        {
+          "title": "動的平衡マネジメント",
+          "author": "福岡伸一/桒原隆志",
+          "body": "生物学者の福岡伸一氏が提唱する「動的平衡」の考え方を、組織運営に当てはめた経営書。",
+          "why": "丸善 丸の内本店の経営書ランキング(12/10〜12/16)で2位",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/122200236/",
+          "cover": ""
+        },
+        {
+          "title": "日本の論点 2027-28",
+          "author": "大前研一",
+          "body": "大前研一氏による年次の論点集。来年以降の経済・社会テーマを把握するのに向く。",
+          "why": "丸善 日本橋店のビジネス・経済ランキング(12/10〜12/16)で3位",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/122200236/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Anthropic、Claude Desktop の不透明な端末情報収集モジュールを削除",
+          "sev": "info",
+          "label": "規制・運用",
+          "body": "「不正対策の試験」として12月15〜27日に一部アカウントで動いていたモジュールを撤去し、モバイルアプリの同種コードも無効化した。端末識別子などを集めていたが、チャットや文書は読んでいないと説明。コードは試験に必要な範囲を超えていたと認めた。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+        },
+        {
+          "title": "Meta の AI 責任者ワン氏、私的な場で AI が経済に与える影響を悲観的に語ったと報道",
+          "sev": "info",
+          "label": "業界",
+          "body": "NYT の報道によると、Alexandr Wang 氏は非公開の催しで、AI が起業で人間を上回り得るとの見方などを述べた。ザッカーバーグ氏の公的な説明と食い違う内容で、同氏は後に不適切な表現を謝罪し、文脈を外れた引用だと述べた。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        },
+        {
+          "title": "OpenAI の主任科学者、AI 開発のペースを測る共通指標に「パープレキシティ」を提案",
+          "sev": "info",
+          "label": "規制",
+          "body": "11月に提案された案で、モデルの予測精度を示す指標を開発速度の上限に使うという考え。研究者は、推論時の計算や後学習を反映せず、ゲームされる恐れもあると指摘し、複数指標の一つとして使うべきだとしている。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        }
+      ]
+    }
+  ]
+}
