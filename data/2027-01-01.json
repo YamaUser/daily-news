@@ -1,0 +1,220 @@
+{
+  "date": "2027-01-01",
+  "generated": "2027-01-01 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "Trellix HX Console の脆弱性3件が CISA KEV に追加、ゼロデイ悪用",
+          "sev": "crit",
+          "label": "CVSS 10.0",
+          "body": "認証バイパス2件(CVSS 9.2)と、認証なしで任意コマンド実行につながる SSRF(CVSS 10.0)で、連鎖させると認証を回避してコードを実行できる。Trellix は一部の HX 顧客への悪用を報告済み。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+          "title": "PaperCut NG/MF の認証不備など4件が KEV 追加",
+          "sev": "crit",
+          "label": "CVSS 9.3",
+          "body": "Release Station の XML-RPC に認証なしで有効トークンを取得できる欠陥(CVSS 9.3)があり、MF ではデシリアライズによるコード実行(CVSS 9.2)も対象。PaperCut は AI を使った攻撃への警戒を呼びかけている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "Google の Gemini 4 モデルのコードが窃取され、Anthropic も同種の攻撃を受けたが阻止",
+          "sev": "high",
+          "label": "影響大",
+          "body": "Google は12/24〜25に、テスト環境の従業員認証情報を悪用され Gemini 4 の2モデルのコードが盗まれたと公表した。Anthropic は同様の攻撃を阻止し、コードやモデルへのアクセスの形跡はないとしている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+        },
+        {
+          "title": "ZeroTier、未知の脆弱性を突かれ内部ネットワークとデータベースに侵入される",
+          "sev": "high",
+          "label": "影響大",
+          "body": "12/18〜22に旧 Central 基盤が侵害され、限定的な請求データなどに到達された。ZeroTier は認証情報の更新と修正を済ませ、顧客にネットワークの作り直しと MFA の再登録を勧めている。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+        },
+        {
+          "title": "Zoho、従業員アカウント2件の乗っ取りで顧客情報が流出",
+          "sev": "high",
+          "label": "影響大",
+          "body": "ソーシャルエンジニアリングで奪われたアカウントから顧客記録の一部が複製された。氏名・連絡先・請求や契約の記録が含まれうるが、パスワードやカード番号は含まれないという。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "イラン外相、米国の攻撃は地域全体を脅かすと警告",
+          "sev": "info",
+          "label": "国際",
+          "body": "トランプ大統領は本日、国家安全保障チームと会合し、イランへの大規模な戦闘再開の是非を協議した。イラン側は米国の海上封鎖で決意が強まったと主張している。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+        },
+        {
+          "title": "ロシアとウクライナ、48時間の新年停戦中に捕虜700人を交換",
+          "sev": "info",
+          "label": "国際",
+          "body": "双方が350人ずつを引き渡したが、互いに停戦違反を主張している。1月7日ごろに500人ずつの追加交換が予定され、米国仲介の協議も1月に再開しうる。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
+        },
+        {
+          "title": "米政権、ウクライナ人の一時保護資格(TPS)を異例の延長",
+          "sev": "info",
+          "label": "国際",
+          "body": "DHS が期限までに終了手続きを取らなかったため、保護は2027年4月19日まで続く。政権は他の15か国のTPSを終了しており、ウクライナとエルサルバドルだけが有効となる。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "ソシンロウバイ",
+          "label": "咲き始め",
+          "body": "黄色い花を咲かせる冬の花木。国営昭和記念公園では12/27に開花始めが報告され、例年は12月下旬から2月中旬ごろまで楽しめる。",
+          "places": [
+            [
+              "国営昭和記念公園(こもれびの池・BBQガーデン南側など)",
+              "東京都立川市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 9,
+            "color": "#f6e27a",
+            "deep": "#d9b23a",
+            "notch": false,
+            "bg": "#e8eef5"
+          },
+          "url": "https://www.showakinen-koen.jp/flower-information/"
+        },
+        {
+          "title": "カンツバキ",
+          "label": "見頃",
+          "body": "冬に咲く赤い花を付けるツバキの仲間。国営昭和記念公園の日本庭園では12/27時点で見頃と報告されている。",
+          "places": [
+            [
+              "国営昭和記念公園(日本庭園)",
+              "東京都立川市"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#e8556d",
+            "deep": "#b52a47",
+            "notch": false,
+            "bg": "#e4eee4"
+          },
+          "url": "https://www.showakinen-koen.jp/flower-information/"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": [
+        {
+          "title": "浅草・梅酒大発見!",
+          "sev": "info",
+          "label": "梅酒",
+          "body": "47都道府県から選んだ約100種類の梅酒を飲み比べられる。30分飲み放題コース2,400円、ガラガラ抽選1杯600円など。ノンアルコールの梅ドリンクもある。",
+          "place": "台東区・梅と星(浅草2-2-4)",
+          "when": "〜1/24(日)(1/12〜14・19休み、11:00〜16:00)",
+          "url": "https://www.enjoytokyo.jp/event/2094781/"
+        },
+        {
+          "title": "虎ノ門ヒルズのお正月 2027(京風お雑煮)",
+          "sev": "info",
+          "label": "野菜",
+          "body": "T-MARKET の Uké で、海老芋や金時人参を使った京風お雑煮(1,100円)を販売。1/6までは各日20食限定。",
+          "place": "港区・虎ノ門ヒルズ T-MARKET",
+          "when": "1/3(日)〜1/11(月・祝)",
+          "url": "https://www.timeout.jp/tokyo/ja/restaurant/newyear-foodevent-2027"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "emptyText": "今日確認できたおすすめ書籍はありません",
+      "books": [
+        {
+          "title": "ブランド&PR戦略",
+          "author": "飯田 和之/松岡 彩/竹綱 一浩 ほか",
+          "body": "日経BOOKプラス掲載の週間ランキング(12/10〜12/16)で、丸善 丸の内本店のビジネス(経営)部門1位。",
+          "why": "経営書の売れ筋で首位",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/122200236/",
+          "cover": ""
+        },
+        {
+          "title": "AI時代の 読む技術大全",
+          "author": "渡邊 康弘",
+          "body": "同ランキングで、丸善 丸の内本店のビジネス(自己啓発)部門4位に入った、AI時代をうたう一冊。",
+          "why": "AI関連の売れ筋",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/122200236/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "OpenAI のエージェントがリーマン予想を解いたと報道、数学者は「奇妙」と評価",
+          "sev": "info",
+          "label": "研究",
+          "body": "NYT の報道を TechCrunch が紹介。OpenAI のエージェントが「テンソル幾何」という手法を使ったとされ、3週間前には Anthropic の研究者が Claude による別の証明を発表しており、両社が功績を争っている。専門家はまだ十分に理解できていないと話す。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        },
+        {
+          "title": "北朝鮮の暗号資産ハッキングに AI ツールが使われたと WSJ が報道",
+          "sev": "info",
+          "label": "安全",
+          "body": "Binance の従業員5人以上の端末が侵害された後、63億ドル規模の被害で出金停止に至ったという。攻撃側は複数社の AI ツールとビデオ通話を装ったマルウェア配布などを併用したとされる。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        },
+        {
+          "title": "AI が採用とセキュリティ負債に与える影響、2027年に向けた分析",
+          "sev": "info",
+          "label": "業界",
+          "body": "テック企業の人員削減は11月までで178,450人(前年比16%増)。MIT と Microsoft の研究では、AI 導入企業ほど若手プログラマーの採用が大きく減った。公表された脆弱性も11月までに10万7千件超と、2025年の通年の2倍超となっている。",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        }
+      ]
+    }
+  ]
+}
