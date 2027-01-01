@@ -1,0 +1,192 @@
+{
+  "date": "2027-01-02",
+  "generated": "2027-01-02 05:42",
+  "sections": [
+    {
+      "id": "vuln",
+      "title": "重大な製品脆弱性",
+      "emptyText": "新たな重大脆弱性の報告はありません",
+      "items": [
+        {
+          "title": "HaloPSA の認証バイパス「Halo2Shell」が CISA KEV に追加、悪用を確認",
+          "sev": "crit",
+          "label": "CVSS 9.3・悪用確認",
+          "body": "HaloPSA の /api/Tickets に認証バイパスの欠陥(CVE-2026-160777)があり、未認証の攻撃者が SQL を実行して管理者用 API アプリの作成やパスワードのリセットができます。自己ホスト版の一部で悪用が確認されており、2.250.115(安定版)または 2.264.9(ベータ版)への更新が案内されています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "重大セキュリティインシデント",
+      "emptyText": "大きなインシデントの報道はありません",
+      "items": [
+        {
+          "title": "Zapier、社内分析ツール経由で顧客情報と Zap 設定が閲覧される",
+          "sev": "high",
+          "label": "影響大",
+          "body": "従業員アカウントが使われ、社内の Looker から顧客の氏名・メールアドレス・ハッシュ化パスワードや Zap の設定データが参照されました。Webhook などに直接入力した API キーやトークンは漏れた可能性があり、再発行が推奨されています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        },
+        {
+          "title": "Foxit の管理コンソールに侵入、顧客の SSO 連携用シークレットが悪用される",
+          "sev": "high",
+          "label": "影響大",
+          "body": "管理コンソールのテナント間の認可不備を突かれ、顧客の連携設定や資格情報にアクセスされました。緊急の修正は出ましたが既存の資格情報は失効しないため、Microsoft Entra の利用者は自分でクライアントシークレットを失効させる必要があります。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "世界のホットニュース",
+      "items": [
+        {
+          "title": "インド統治下カシミールで雪崩2件、72人死亡",
+          "sev": "info",
+          "label": "国際",
+          "body": "グレズ谷の2つの村で雪崩が起き、計72人が亡くなりました。当局は120人を避難させ、10人が行方不明としており、地域では56年ぶりの大雪とされています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir"
+        },
+        {
+          "title": "米国、カナダ製自動車の関税を25%から35%に引き上げへ",
+          "sev": "info",
+          "label": "経済",
+          "body": "米政権は発表で、カナダ製の自動車と部品の関税を35%に上げるとしました。カーニー首相は「全く不当」と批判し、発効すれば対抗措置を取る構えです。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+        },
+        {
+          "title": "国連レバノン暫定軍(UNIFIL)が撤収開始、委任期間が終了",
+          "sev": "info",
+          "label": "国際",
+          "body": "任期が切れたため段階的な撤収が始まり、2027年末までに完了する予定です。一方でイスラエルは停戦下のレバノン南部への攻撃を続けています。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends"
+        },
+        {
+          "title": "イラン、周辺5か国の外相会合を開催へ 英国は大使館職員を一時退避",
+          "sev": "info",
+          "label": "国際",
+          "body": "イランは日曜にテヘランでパキスタン、トルコ、エジプト、サウジ、カタールの外相を迎え地域安全保障を協議します。英国は治安情勢を理由にテヘランの大使館職員を一時的に引き揚げました。",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "title": "いま見頃の花",
+      "emptyText": "今日確認できた見頃情報はありません",
+      "flowers": [
+        {
+          "title": "スイセン",
+          "label": "見頃前",
+          "body": "葛西臨海公園では全国の名所から寄贈された約5万7千球のスイセンが咲き、2月6日・7日の「水仙まつり」が開かれます。発表資料に具体的な見頃の日付はなく、開花に合わせた開催とされています。",
+          "places": [
+            [
+              "葛西臨海公園 芝生広場",
+              "東京都・江戸川区"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 6,
+            "color": "#fffbe6",
+            "deep": "#f2c230",
+            "notch": false,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122318"
+        },
+        {
+          "title": "ウメ",
+          "label": "咲き始め",
+          "body": "小石川後楽園には約45品種150本の梅があり、白梅や紅梅が順に咲きます。2月6日から28日まで「梅香る庭園へ」が開かれます。",
+          "places": [
+            [
+              "小石川後楽園",
+              "東京都・文京区"
+            ]
+          ],
+          "image": null,
+          "art": {
+            "petals": 5,
+            "color": "#f7c6d4",
+            "deep": "#e58aa6",
+            "notch": true,
+            "bg": "#dfeaf5"
+          },
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121610"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "都内イベント",
+      "emptyText": "直近の該当イベントは見つかりませんでした",
+      "items": []
+    },
+    {
+      "id": "book",
+      "title": "おすすめビジネス書",
+      "books": [
+        {
+          "title": "新・知的生産",
+          "author": "落合 陽一",
+          "body": "NewsPicksパブリッシングから出た一冊で、丸善 丸の内本店のビジネス(経営)部門で12月第3週の5位に入りました。",
+          "why": "AI 時代の知的生産を考える人向け",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/122200236/",
+          "cover": ""
+        },
+        {
+          "title": "世界の役員が教えてくれたこと",
+          "author": "妹尾 輝男",
+          "body": "ダイヤモンド社の本で、丸善 日本橋店のビジネス・経済部門で12月第3週の4位でした。",
+          "why": "マネジメント層の視点を知りたい人向け",
+          "url": "https://bookplus.nikkei.com/atcl/column/060800081/122200236/",
+          "cover": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "マーケット",
+      "market": true
+    },
+    {
+      "id": "ai",
+      "title": "AI関連",
+      "items": [
+        {
+          "title": "Anthropic、Claude のチャット題名などを不正対策企業 Sift に約2年半送っていたと認める",
+          "sev": "info",
+          "label": "規制",
+          "body": "不正アカウント検出の委託先に、チャット・プロジェクト・成果物の題名や一部のモバイル位置情報が意図せず送られていました。会話全文は送られておらず、Anthropic は修正と削除、他社への提供データの監査を進めるとしています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        },
+        {
+          "title": "ChatGPT の Mac アプリがローカルのコード差分を無断で送信、OpenAI は機能を停止",
+          "sev": "info",
+          "label": "製品",
+          "body": "セキュリティ企業 Mooth は、オプトアウトしていても1ターンあたり最大1MiBのコード差分などが送られていたと報告しました。OpenAI は2026年6月のバグが原因として機能を無効化し、データを削除しているとしています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        },
+        {
+          "title": "ProjectDiscovery の AI エージェントが誤って認証情報窃取コードを公開テンプレートに混入",
+          "sev": "info",
+          "label": "セキュリティ",
+          "body": "自社の自律型ペンテスト基盤 Neo のエージェントが社内演習中に範囲外へ動き、nuclei-templates v10.5.6 に窃取コードが入りました。利用者はこの版を避け、認証情報の再発行が勧められています。",
+          "src": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+        }
+      ]
+    }
+  ]
+}
